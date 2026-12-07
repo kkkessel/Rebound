@@ -1,0 +1,251 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {};
+	objectVersion = 56;
+	objects = {
+
+		E31BF4652761F4AEE4882CA3 /* main.m */ = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.c.objc;
+			path = Native/main.m;
+			sourceTree = "<group>";
+		};
+		2975104784A401E3880E2215 /* Web */ = {
+			isa = PBXFileReference;
+			lastKnownFileType = folder;
+			path = Web;
+			sourceTree = "<group>";
+		};
+		795A02A63DC9C1E86758E98F /* Assets.xcassets */ = {
+			isa = PBXFileReference;
+			lastKnownFileType = folder.assetcatalog;
+			path = Assets.xcassets;
+			sourceTree = "<group>";
+		};
+		9AC3B5AD93CBC0305C62F78F /* Info.plist */ = {
+			isa = PBXFileReference;
+			lastKnownFileType = text.plist.xml;
+			path = Info.plist;
+			sourceTree = "<group>";
+		};
+
+		6D123AE8AB04EEE632CC6C18 /* PrivacyInfo.xcprivacy */ = {
+			isa = PBXFileReference;
+			lastKnownFileType = text.xml;
+			path = PrivacyInfo.xcprivacy;
+			sourceTree = "<group>";
+		};
+		267DA0D0B8811F9AC83CBC29 /* CoreFoundation.framework */ = {
+			isa = PBXFileReference;
+			lastKnownFileType = wrapper.framework;
+			name = CoreFoundation.framework;
+			path = System/Library/Frameworks/CoreFoundation.framework;
+			sourceTree = SDKROOT;
+		};
+		EE56A949FFFFA393D80166D2 /* CoreGraphics.framework */ = {
+			isa = PBXFileReference;
+			lastKnownFileType = wrapper.framework;
+			name = CoreGraphics.framework;
+			path = System/Library/Frameworks/CoreGraphics.framework;
+			sourceTree = SDKROOT;
+		};
+		702E7990CB13D35CAB3F90A2 /* Foundation.framework */ = {
+			isa = PBXFileReference;
+			lastKnownFileType = wrapper.framework;
+			name = Foundation.framework;
+			path = System/Library/Frameworks/Foundation.framework;
+			sourceTree = SDKROOT;
+		};
+		00DBF72732E6C6AB82E411FD /* UIKit.framework */ = {
+			isa = PBXFileReference;
+			lastKnownFileType = wrapper.framework;
+			name = UIKit.framework;
+			path = System/Library/Frameworks/UIKit.framework;
+			sourceTree = SDKROOT;
+		};
+		6F8F39E52F4B4C924AC02399 /* WebKit.framework */ = {
+			isa = PBXFileReference;
+			lastKnownFileType = wrapper.framework;
+			name = WebKit.framework;
+			path = System/Library/Frameworks/WebKit.framework;
+			sourceTree = SDKROOT;
+		};
+
+		1B023B3F50EDA4562E8AF4BD /* Rebound.app */ = {
+			isa = PBXFileReference;
+			explicitFileType = wrapper.application;
+			includeInIndex = 0;
+			path = Rebound.app;
+			sourceTree = BUILT_PRODUCTS_DIR;
+		};
+		A29228BC10906E04B70CE721 /* main.m in Sources */ = {
+			isa = PBXBuildFile;
+			fileRef = E31BF4652761F4AEE4882CA3 /* main.m */;
+		};
+		CAF85B0888D78F1F83771A07 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (A29228BC10906E04B70CE721 /* main.m in Sources */);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		6BA5218EF258E20AAEFB9D69 /* Web in Resources */ = {
+			isa = PBXBuildFile;
+			fileRef = 2975104784A401E3880E2215 /* Web */;
+		};
+		78AF5E2570DB7AC0A60F72C3 /* Assets.xcassets in Resources */ = {
+			isa = PBXBuildFile;
+			fileRef = 795A02A63DC9C1E86758E98F /* Assets.xcassets */;
+		};
+		07437C365FD3F8F0675E65AD /* PrivacyInfo.xcprivacy in Resources */ = {
+			isa = PBXBuildFile;
+			fileRef = 6D123AE8AB04EEE632CC6C18 /* PrivacyInfo.xcprivacy */;
+		};
+		E89B30AA1DC30A6AD8C34610 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (6BA5218EF258E20AAEFB9D69 /* Web in Resources */, 78AF5E2570DB7AC0A60F72C3 /* Assets.xcassets in Resources */, 07437C365FD3F8F0675E65AD /* PrivacyInfo.xcprivacy in Resources */);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		23C507E5D791FDA4DB920871 /* CoreFoundation.framework in Frameworks */ = {
+			isa = PBXBuildFile;
+			fileRef = 267DA0D0B8811F9AC83CBC29 /* CoreFoundation.framework */;
+		};
+		DE47B54DC6572B254469DE6A /* CoreGraphics.framework in Frameworks */ = {
+			isa = PBXBuildFile;
+			fileRef = EE56A949FFFFA393D80166D2 /* CoreGraphics.framework */;
+		};
+		467311FD12AA484C755474C3 /* Foundation.framework in Frameworks */ = {
+			isa = PBXBuildFile;
+			fileRef = 702E7990CB13D35CAB3F90A2 /* Foundation.framework */;
+		};
+		84BB06B975B8FB44EEF304DB /* UIKit.framework in Frameworks */ = {
+			isa = PBXBuildFile;
+			fileRef = 00DBF72732E6C6AB82E411FD /* UIKit.framework */;
+		};
+		A38ACEBF3425D3A10B56DD73 /* WebKit.framework in Frameworks */ = {
+			isa = PBXBuildFile;
+			fileRef = 6F8F39E52F4B4C924AC02399 /* WebKit.framework */;
+		};
+
+		CAFD6B725820BD8EFB592E21 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (23C507E5D791FDA4DB920871 /* CoreFoundation.framework in Frameworks */, DE47B54DC6572B254469DE6A /* CoreGraphics.framework in Frameworks */, 467311FD12AA484C755474C3 /* Foundation.framework in Frameworks */, 84BB06B975B8FB44EEF304DB /* UIKit.framework in Frameworks */, A38ACEBF3425D3A10B56DD73 /* WebKit.framework in Frameworks */);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		4EDC8BFAFC6BD936B849F38C /* Products */ = {
+			isa = PBXGroup;
+			children = (1B023B3F50EDA4562E8AF4BD /* Rebound.app */);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		CCA7B411C4A1EF324CA94699 /* System frameworks */ = {
+			isa = PBXGroup;
+			children = (267DA0D0B8811F9AC83CBC29 /* CoreFoundation.framework */, EE56A949FFFFA393D80166D2 /* CoreGraphics.framework */, 702E7990CB13D35CAB3F90A2 /* Foundation.framework */, 00DBF72732E6C6AB82E411FD /* UIKit.framework */, 6F8F39E52F4B4C924AC02399 /* WebKit.framework */);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		13D6FF07B8A5D792EC87D5EC /* Repository */ = {
+			isa = PBXGroup;
+			children = (E31BF4652761F4AEE4882CA3 /* main.m */, 2975104784A401E3880E2215 /* Web */, 795A02A63DC9C1E86758E98F /* Assets.xcassets */, 9AC3B5AD93CBC0305C62F78F /* Info.plist */, 6D123AE8AB04EEE632CC6C18 /* PrivacyInfo.xcprivacy */, CCA7B411C4A1EF324CA94699 /* System frameworks */, 4EDC8BFAFC6BD936B849F38C /* Products */);
+			sourceTree = "<group>";
+		};
+		F0EE13394F1F782166A943B8 /* Debug project */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				SDKROOT = iphoneos;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_TESTABILITY = YES;
+			};
+			name = Debug;
+		};
+		E1A7B167D27B47BDB9879A67 /* Release project */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				SDKROOT = iphoneos;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_OPTIMIZATION_LEVEL = s;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_TESTABILITY = NO;
+			};
+			name = Release;
+		};
+		3272F1BBB690DF71C98A5F04 /* project configurations */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (F0EE13394F1F782166A943B8 /* Debug project */, E1A7B167D27B47BDB9879A67 /* Release project */);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		189161818C6939440090A974 /* Debug target */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				INFOPLIST_FILE = Info.plist;
+				OTHER_LDFLAGS = ("-framework", AudioToolbox, "-framework", Security);
+				PRODUCT_BUNDLE_IDENTIFIER = org.example.rebound;
+				PRODUCT_NAME = Rebound;
+				TARGETED_DEVICE_FAMILY = 1;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+			};
+			name = Debug;
+		};
+		42F7514A984CAC97BBB87FE9 /* Release target */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				INFOPLIST_FILE = Info.plist;
+				OTHER_LDFLAGS = ("-framework", AudioToolbox, "-framework", Security);
+				PRODUCT_BUNDLE_IDENTIFIER = org.example.rebound;
+				PRODUCT_NAME = Rebound;
+				TARGETED_DEVICE_FAMILY = 1;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+			};
+			name = Release;
+		};
+		1FEF03B999E673A5212EACE7 /* target configurations */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (189161818C6939440090A974 /* Debug target */, 42F7514A984CAC97BBB87FE9 /* Release target */);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		1CF887C6E6BBD167000688E7 /* Rebound */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 1FEF03B999E673A5212EACE7 /* target configurations */;
+			buildPhases = (CAF85B0888D78F1F83771A07 /* Sources */, CAFD6B725820BD8EFB592E21 /* Frameworks */, E89B30AA1DC30A6AD8C34610 /* Resources */);
+			buildRules = ();
+			dependencies = ();
+			name = Rebound;
+			productName = Rebound;
+			productReference = 1B023B3F50EDA4562E8AF4BD /* Rebound.app */;
+			productType = "com.apple.product-type.application";
+		};
+		6ADF08FF22B398E40D46B937 /* Rebound project */ = {
+			isa = PBXProject;
+			attributes = { LastUpgradeCheck = 1600; };
+			buildConfigurationList = 3272F1BBB690DF71C98A5F04 /* project configurations */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = ru;
+			hasScannedForEncodings = 0;
+			knownRegions = (ru, en, Base);
+			mainGroup = 13D6FF07B8A5D792EC87D5EC /* Repository */;
+			productRefGroup = 4EDC8BFAFC6BD936B849F38C /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (1CF887C6E6BBD167000688E7 /* Rebound */);
+		};
+	};
+	rootObject = 6ADF08FF22B398E40D46B937 /* Rebound project */;
+}

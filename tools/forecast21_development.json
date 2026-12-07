@@ -1,0 +1,1602 @@
+{
+  "split": "development",
+  "targetsFromUTC": "2026-10-15T00:00:00.000Z",
+  "targetsUntilUTCExclusive": "2026-11-16T00:00:00.000Z",
+  "horizonBars": 3,
+  "strideBars": 3,
+  "historyBars": 160,
+  "lookback": 48,
+  "source": "Binance USD-M futures klines",
+  "design": "Each UTC origin is the opening time of the first target. All targets are inside the named split; the input ends on the previous bar. Only origins ready for all models are scored.",
+  "definitions": {
+    "ohlcMapePct": "Mean absolute percentage error using actual price per field, equal weight for each OHLC field and step.",
+    "closeIntervalCoveragePct": "Inclusive fraction of target closes inside the issued interval, times 100.",
+    "meanIntervalWidthPctOfLastClose": "Mean upper minus lower bound, divided by last known close and multiplied by 100.",
+    "micro": "Every paired origin has equal weight. 5m contributes more origins than 1h.",
+    "macro": "Each contract/interval cell with a defined metric has equal weight."
+  },
+  "cells": [
+    {
+      "symbol": "BTCUSDT",
+      "interval": "5m",
+      "diagnostics": {
+        "scheduled": 3072,
+        "missingTargets": 0,
+        "shortHistory": 0,
+        "eligible": 3072,
+        "paired": 3072,
+        "statuses": {
+          "flat": {
+            "ready": 3072
+          },
+          "range": {
+            "ready": 3072
+          },
+          "drift": {
+            "ready": 3072
+          }
+        }
+      },
+      "models": {
+        "flat": {
+          "predictions": 3072,
+          "candles": 9216,
+          "ohlcMapePct": 0.10270438884006104,
+          "fieldMapePct": {
+            "o": 0.06897030088226958,
+            "h": 0.11050802245774206,
+            "l": 0.11683350944552538,
+            "c": 0.11450572257470713
+          },
+          "intervalsIssued": 9216,
+          "hits": 7144,
+          "closeIntervalCoveragePct": 77.51736111111111,
+          "meanIntervalWidthPctOfLastClose": 0.33971121685375366,
+          "thirdCloseMapePct": 0.13667092867338568,
+          "byStep": [
+            {
+              "step": 1,
+              "candles": 3072,
+              "ohlcMapePct": 0.06443025023960557,
+              "fieldMapePct": {
+                "o": 0.00006301534911434638,
+                "h": 0.08281896179545205,
+                "l": 0.08532258304122921,
+                "c": 0.08951644077262666
+              },
+              "intervalsIssued": 3072,
+              "hits": 2326,
+              "closeIntervalCoveragePct": 75.71614583333333,
+              "meanIntervalWidthPctOfLastClose": 0.2448890159304599
+            },
+            {
+              "step": 2,
+              "candles": 3072,
+              "ohlcMapePct": 0.11067052643797426,
+              "fieldMapePct": {
+                "o": 0.08951605795665098,
+                "h": 0.115123447815157,
+                "l": 0.12071280170197995,
+                "c": 0.11732979827810908
+              },
+              "intervalsIssued": 3072,
+              "hits": 2396,
+              "closeIntervalCoveragePct": 77.99479166666667,
+              "meanIntervalWidthPctOfLastClose": 0.3502464304463564
+            },
+            {
+              "step": 3,
+              "candles": 3072,
+              "ohlcMapePct": 0.1330123898426033,
+              "fieldMapePct": {
+                "o": 0.11733182934104336,
+                "h": 0.13358165776261713,
+                "l": 0.14446514359336696,
+                "c": 0.13667092867338568
+              },
+              "intervalsIssued": 3072,
+              "hits": 2422,
+              "closeIntervalCoveragePct": 78.84114583333333,
+              "meanIntervalWidthPctOfLastClose": 0.4239982041844447
+            }
+          ]
+        },
+        "range": {
+          "predictions": 3072,
+          "candles": 9216,
+          "ohlcMapePct": 0.09559610194855282,
+          "fieldMapePct": {
+            "o": 0.06897030088226958,
+            "h": 0.09816199945688972,
+            "l": 0.1007463848803449,
+            "c": 0.11450572257470713
+          },
+          "intervalsIssued": 9216,
+          "hits": 7144,
+          "closeIntervalCoveragePct": 77.51736111111111,
+          "meanIntervalWidthPctOfLastClose": 0.33971121685375366,
+          "thirdCloseMapePct": 0.13667092867338568,
+          "byStep": [
+            {
+              "step": 1,
+              "candles": 3072,
+              "ohlcMapePct": 0.053574326802339776,
+              "fieldMapePct": {
+                "o": 0.00006301534911434638,
+                "h": 0.06268172224729872,
+                "l": 0.06203612884031937,
+                "c": 0.08951644077262666
+              },
+              "intervalsIssued": 3072,
+              "hits": 2326,
+              "closeIntervalCoveragePct": 75.71614583333333,
+              "meanIntervalWidthPctOfLastClose": 0.2448890159304599
+            },
+            {
+              "step": 2,
+              "candles": 3072,
+              "ohlcMapePct": 0.10469064579886363,
+              "fieldMapePct": {
+                "o": 0.08951605795665098,
+                "h": 0.10467500565708866,
+                "l": 0.1072417213036058,
+                "c": 0.11732979827810908
+              },
+              "intervalsIssued": 3072,
+              "hits": 2396,
+              "closeIntervalCoveragePct": 77.99479166666667,
+              "meanIntervalWidthPctOfLastClose": 0.3502464304463564
+            },
+            {
+              "step": 3,
+              "candles": 3072,
+              "ohlcMapePct": 0.12852333324445508,
+              "fieldMapePct": {
+                "o": 0.11733182934104336,
+                "h": 0.12712927046628178,
+                "l": 0.13296130449710955,
+                "c": 0.13667092867338568
+              },
+              "intervalsIssued": 3072,
+              "hits": 2422,
+              "closeIntervalCoveragePct": 78.84114583333333,
+              "meanIntervalWidthPctOfLastClose": 0.4239982041844447
+            }
+          ]
+        },
+        "drift": {
+          "predictions": 3072,
+          "candles": 9216,
+          "ohlcMapePct": 0.09650399987240198,
+          "fieldMapePct": {
+            "o": 0.06905213056135803,
+            "h": 0.10022357344718641,
+            "l": 0.10203116909805152,
+            "c": 0.11470912638301195
+          },
+          "intervalsIssued": 9216,
+          "hits": 7144,
+          "closeIntervalCoveragePct": 77.51736111111111,
+          "meanIntervalWidthPctOfLastClose": 0.33971121685375366,
+          "thirdCloseMapePct": 0.13703568438633276,
+          "byStep": [
+            {
+              "step": 1,
+              "candles": 3072,
+              "ohlcMapePct": 0.05357699104088023,
+              "fieldMapePct": {
+                "o": 0.00006301534911434638,
+                "h": 0.06268434886195604,
+                "l": 0.06203245931439974,
+                "c": 0.0895281406380508
+              },
+              "intervalsIssued": 3072,
+              "hits": 2326,
+              "closeIntervalCoveragePct": 75.71614583333333,
+              "meanIntervalWidthPctOfLastClose": 0.2448890159304599
+            },
+            {
+              "step": 2,
+              "candles": 3072,
+              "ohlcMapePct": 0.10550600248917356,
+              "fieldMapePct": {
+                "o": 0.089528322879018,
+                "h": 0.10667183744348292,
+                "l": 0.10826029550954101,
+                "c": 0.11756355412465236
+              },
+              "intervalsIssued": 3072,
+              "hits": 2396,
+              "closeIntervalCoveragePct": 77.99479166666667,
+              "meanIntervalWidthPctOfLastClose": 0.3502464304463564
+            },
+            {
+              "step": 3,
+              "candles": 3072,
+              "ohlcMapePct": 0.13042900608715216,
+              "fieldMapePct": {
+                "o": 0.11756505345594177,
+                "h": 0.13131453403612028,
+                "l": 0.13580075247021378,
+                "c": 0.13703568438633276
+              },
+              "intervalsIssued": 3072,
+              "hits": 2422,
+              "closeIntervalCoveragePct": 78.84114583333333,
+              "meanIntervalWidthPctOfLastClose": 0.4239982041844447
+            }
+          ]
+        }
+      }
+    },
+    {
+      "symbol": "BTCUSDT",
+      "interval": "1h",
+      "diagnostics": {
+        "scheduled": 256,
+        "missingTargets": 0,
+        "shortHistory": 0,
+        "eligible": 256,
+        "paired": 256,
+        "statuses": {
+          "flat": {
+            "ready": 256
+          },
+          "range": {
+            "ready": 256
+          },
+          "drift": {
+            "ready": 256
+          }
+        }
+      },
+      "models": {
+        "flat": {
+          "predictions": 256,
+          "candles": 768,
+          "ohlcMapePct": 0.340480429628206,
+          "fieldMapePct": {
+            "o": 0.21137622014689025,
+            "h": 0.3402548495926095,
+            "l": 0.4441973974387392,
+            "c": 0.3660932513345851
+          },
+          "intervalsIssued": 768,
+          "hits": 594,
+          "closeIntervalCoveragePct": 77.34375,
+          "meanIntervalWidthPctOfLastClose": 1.0466491385958083,
+          "thirdCloseMapePct": 0.46421279562879525,
+          "byStep": [
+            {
+              "step": 1,
+              "candles": 256,
+              "ohlcMapePct": 0.2160560915769193,
+              "fieldMapePct": {
+                "o": 0.00006681061290404336,
+                "h": 0.25391436264887013,
+                "l": 0.3374303493399586,
+                "c": 0.2728128437059445
+              },
+              "intervalsIssued": 256,
+              "hits": 198,
+              "closeIntervalCoveragePct": 77.34375,
+              "meanIntervalWidthPctOfLastClose": 0.757693600626444
+            },
+            {
+              "step": 2,
+              "candles": 256,
+              "ohlcMapePct": 0.35849681612785445,
+              "fieldMapePct": {
+                "o": 0.27280665690848144,
+                "h": 0.3561353952992264,
+                "l": 0.44379109763469454,
+                "c": 0.36125411466901536
+              },
+              "intervalsIssued": 256,
+              "hits": 199,
+              "closeIntervalCoveragePct": 77.734375,
+              "meanIntervalWidthPctOfLastClose": 1.0372741207821532
+            },
+            {
+              "step": 3,
+              "candles": 256,
+              "ohlcMapePct": 0.4468883811798442,
+              "fieldMapePct": {
+                "o": 0.36125519291928526,
+                "h": 0.410714790829732,
+                "l": 0.5513707453415645,
+                "c": 0.46421279562879525
+              },
+              "intervalsIssued": 256,
+              "hits": 197,
+              "closeIntervalCoveragePct": 76.953125,
+              "meanIntervalWidthPctOfLastClose": 1.344979694378828
+            }
+          ]
+        },
+        "range": {
+          "predictions": 256,
+          "candles": 768,
+          "ohlcMapePct": 0.30928084144192813,
+          "fieldMapePct": {
+            "o": 0.21137622014689025,
+            "h": 0.29155978416031575,
+            "l": 0.3680941101259214,
+            "c": 0.3660932513345851
+          },
+          "intervalsIssued": 768,
+          "hits": 594,
+          "closeIntervalCoveragePct": 77.34375,
+          "meanIntervalWidthPctOfLastClose": 1.0466491385958083,
+          "thirdCloseMapePct": 0.46421279562879525,
+          "byStep": [
+            {
+              "step": 1,
+              "candles": 256,
+              "ohlcMapePct": 0.1732925742198138,
+              "fieldMapePct": {
+                "o": 0.00006681061290404336,
+                "h": 0.1797701300678719,
+                "l": 0.24052051249253487,
+                "c": 0.2728128437059445
+              },
+              "intervalsIssued": 256,
+              "hits": 198,
+              "closeIntervalCoveragePct": 77.34375,
+              "meanIntervalWidthPctOfLastClose": 0.757693600626444
+            },
+            {
+              "step": 2,
+              "candles": 256,
+              "ohlcMapePct": 0.3321810445506447,
+              "fieldMapePct": {
+                "o": 0.27280665690848144,
+                "h": 0.317953996641032,
+                "l": 0.37670940998404995,
+                "c": 0.36125411466901536
+              },
+              "intervalsIssued": 256,
+              "hits": 199,
+              "closeIntervalCoveragePct": 77.734375,
+              "meanIntervalWidthPctOfLastClose": 1.0372741207821532
+            },
+            {
+              "step": 3,
+              "candles": 256,
+              "ohlcMapePct": 0.4223689055553258,
+              "fieldMapePct": {
+                "o": 0.36125519291928526,
+                "h": 0.37695522577204327,
+                "l": 0.48705240790117954,
+                "c": 0.46421279562879525
+              },
+              "intervalsIssued": 256,
+              "hits": 197,
+              "closeIntervalCoveragePct": 76.953125,
+              "meanIntervalWidthPctOfLastClose": 1.344979694378828
+            }
+          ]
+        },
+        "drift": {
+          "predictions": 256,
+          "candles": 768,
+          "ohlcMapePct": 0.31227641875937345,
+          "fieldMapePct": {
+            "o": 0.2116716833944563,
+            "h": 0.29535558031925935,
+            "l": 0.3757320259102308,
+            "c": 0.36634638541354736
+          },
+          "intervalsIssued": 768,
+          "hits": 594,
+          "closeIntervalCoveragePct": 77.34375,
+          "meanIntervalWidthPctOfLastClose": 1.0466491385958083,
+          "thirdCloseMapePct": 0.4640851089532343,
+          "byStep": [
+            {
+              "step": 1,
+              "candles": 256,
+              "ohlcMapePct": 0.17321129448890982,
+              "fieldMapePct": {
+                "o": 0.00006681061290404336,
+                "h": 0.1797723465570653,
+                "l": 0.2405199347939844,
+                "c": 0.2724860859916856
+              },
+              "intervalsIssued": 256,
+              "hits": 198,
+              "closeIntervalCoveragePct": 77.34375,
+              "meanIntervalWidthPctOfLastClose": 0.757693600626444
+            },
+            {
+              "step": 2,
+              "candles": 256,
+              "ohlcMapePct": 0.3357690817021255,
+              "fieldMapePct": {
+                "o": 0.2724792007489078,
+                "h": 0.32042072128847326,
+                "l": 0.3877084434753987,
+                "c": 0.3624679612957221
+              },
+              "intervalsIssued": 256,
+              "hits": 199,
+              "closeIntervalCoveragePct": 77.734375,
+              "meanIntervalWidthPctOfLastClose": 1.0372741207821532
+            },
+            {
+              "step": 3,
+              "candles": 256,
+              "ohlcMapePct": 0.42784888008708505,
+              "fieldMapePct": {
+                "o": 0.36246903882155707,
+                "h": 0.38587367311223936,
+                "l": 0.4989676994613094,
+                "c": 0.4640851089532343
+              },
+              "intervalsIssued": 256,
+              "hits": 197,
+              "closeIntervalCoveragePct": 76.953125,
+              "meanIntervalWidthPctOfLastClose": 1.344979694378828
+            }
+          ]
+        }
+      }
+    },
+    {
+      "symbol": "GRAMUSDT",
+      "interval": "5m",
+      "diagnostics": {
+        "scheduled": 3072,
+        "missingTargets": 0,
+        "shortHistory": 0,
+        "eligible": 3072,
+        "paired": 3072,
+        "statuses": {
+          "flat": {
+            "ready": 3072
+          },
+          "range": {
+            "ready": 3072
+          },
+          "drift": {
+            "ready": 3072
+          }
+        }
+      },
+      "models": {
+        "flat": {
+          "predictions": 3072,
+          "candles": 9216,
+          "ohlcMapePct": 0.20469035923012846,
+          "fieldMapePct": {
+            "o": 0.14440820978089264,
+            "h": 0.21924250289022376,
+            "l": 0.23309177041957607,
+            "c": 0.22201895382982142
+          },
+          "intervalsIssued": 9216,
+          "hits": 7112,
+          "closeIntervalCoveragePct": 77.17013888888889,
+          "meanIntervalWidthPctOfLastClose": 0.6654024507407449,
+          "thirdCloseMapePct": 0.2703053207581079,
+          "byStep": [
+            {
+              "step": 1,
+              "candles": 3072,
+              "ohlcMapePct": 0.13806693918328242,
+              "fieldMapePct": {
+                "o": 0.037747449678304845,
+                "h": 0.1655133889141879,
+                "l": 0.182493176299538,
+                "c": 0.16651374184109893
+              },
+              "intervalsIssued": 3072,
+              "hits": 2325,
+              "closeIntervalCoveragePct": 75.68359375,
+              "meanIntervalWidthPctOfLastClose": 0.48809875877438674
+            },
+            {
+              "step": 2,
+              "candles": 3072,
+              "ohlcMapePct": 0.21445400857396188,
+              "fieldMapePct": {
+                "o": 0.16651525994243613,
+                "h": 0.22516638135599162,
+                "l": 0.23689659410716232,
+                "c": 0.2292377988902574
+              },
+              "intervalsIssued": 3072,
+              "hits": 2391,
+              "closeIntervalCoveragePct": 77.83203125,
+              "meanIntervalWidthPctOfLastClose": 0.6865287461090802
+            },
+            {
+              "step": 3,
+              "candles": 3072,
+              "ohlcMapePct": 0.26155012993314114,
+              "fieldMapePct": {
+                "o": 0.2289619197219369,
+                "h": 0.26704773840049184,
+                "l": 0.27988554085202794,
+                "c": 0.2703053207581079
+              },
+              "intervalsIssued": 3072,
+              "hits": 2396,
+              "closeIntervalCoveragePct": 77.99479166666667,
+              "meanIntervalWidthPctOfLastClose": 0.8215798473387675
+            }
+          ]
+        },
+        "range": {
+          "predictions": 3072,
+          "candles": 9216,
+          "ohlcMapePct": 0.1857968232100703,
+          "fieldMapePct": {
+            "o": 0.14440820978089264,
+            "h": 0.18544403388442174,
+            "l": 0.19131609534514538,
+            "c": 0.22201895382982142
+          },
+          "intervalsIssued": 9216,
+          "hits": 7112,
+          "closeIntervalCoveragePct": 77.17013888888889,
+          "meanIntervalWidthPctOfLastClose": 0.6654024507407449,
+          "thirdCloseMapePct": 0.2703053207581079,
+          "byStep": [
+            {
+              "step": 1,
+              "candles": 3072,
+              "ohlcMapePct": 0.10920555812188522,
+              "fieldMapePct": {
+                "o": 0.037747449678304845,
+                "h": 0.11340214226739798,
+                "l": 0.11915889870073915,
+                "c": 0.16651374184109893
+              },
+              "intervalsIssued": 3072,
+              "hits": 2325,
+              "closeIntervalCoveragePct": 75.68359375,
+              "meanIntervalWidthPctOfLastClose": 0.48809875877438674
+            },
+            {
+              "step": 2,
+              "candles": 3072,
+              "ohlcMapePct": 0.19842883286383114,
+              "fieldMapePct": {
+                "o": 0.16651525994243613,
+                "h": 0.19687768172130618,
+                "l": 0.20108459090132477,
+                "c": 0.2292377988902574
+              },
+              "intervalsIssued": 3072,
+              "hits": 2391,
+              "closeIntervalCoveragePct": 77.83203125,
+              "meanIntervalWidthPctOfLastClose": 0.6865287461090802
+            },
+            {
+              "step": 3,
+              "candles": 3072,
+              "ohlcMapePct": 0.24975607864449453,
+              "fieldMapePct": {
+                "o": 0.2289619197219369,
+                "h": 0.24605227766456103,
+                "l": 0.25370479643337224,
+                "c": 0.2703053207581079
+              },
+              "intervalsIssued": 3072,
+              "hits": 2396,
+              "closeIntervalCoveragePct": 77.99479166666667,
+              "meanIntervalWidthPctOfLastClose": 0.8215798473387675
+            }
+          ]
+        },
+        "drift": {
+          "predictions": 3072,
+          "candles": 9216,
+          "ohlcMapePct": 0.18808926120150837,
+          "fieldMapePct": {
+            "o": 0.145124352194591,
+            "h": 0.18883513103805785,
+            "l": 0.19495815820697768,
+            "c": 0.22343940336640689
+          },
+          "intervalsIssued": 9216,
+          "hits": 7112,
+          "closeIntervalCoveragePct": 77.17013888888889,
+          "meanIntervalWidthPctOfLastClose": 0.6654024507407449,
+          "thirdCloseMapePct": 0.27246978859859167,
+          "byStep": [
+            {
+              "step": 1,
+              "candles": 3072,
+              "ohlcMapePct": 0.10922749782039098,
+              "fieldMapePct": {
+                "o": 0.037747449678304845,
+                "h": 0.11345742840785532,
+                "l": 0.11874629373489616,
+                "c": 0.1669588194605076
+              },
+              "intervalsIssued": 3072,
+              "hits": 2325,
+              "closeIntervalCoveragePct": 75.68359375,
+              "meanIntervalWidthPctOfLastClose": 0.48809875877438674
+            },
+            {
+              "step": 2,
+              "candles": 3072,
+              "ohlcMapePct": 0.2006091337635648,
+              "fieldMapePct": {
+                "o": 0.16694727513286575,
+                "h": 0.1993876759718662,
+                "l": 0.20521198190940582,
+                "c": 0.2308896020401214
+              },
+              "intervalsIssued": 3072,
+              "hits": 2391,
+              "closeIntervalCoveragePct": 77.83203125,
+              "meanIntervalWidthPctOfLastClose": 0.6865287461090802
+            },
+            {
+              "step": 3,
+              "candles": 3072,
+              "ohlcMapePct": 0.2544311520205693,
+              "fieldMapePct": {
+                "o": 0.23067833177260247,
+                "h": 0.25366028873445207,
+                "l": 0.26091619897663104,
+                "c": 0.27246978859859167
+              },
+              "intervalsIssued": 3072,
+              "hits": 2396,
+              "closeIntervalCoveragePct": 77.99479166666667,
+              "meanIntervalWidthPctOfLastClose": 0.8215798473387675
+            }
+          ]
+        }
+      }
+    },
+    {
+      "symbol": "GRAMUSDT",
+      "interval": "1h",
+      "diagnostics": {
+        "scheduled": 256,
+        "missingTargets": 0,
+        "shortHistory": 0,
+        "eligible": 256,
+        "paired": 256,
+        "statuses": {
+          "flat": {
+            "ready": 256
+          },
+          "range": {
+            "ready": 256
+          },
+          "drift": {
+            "ready": 256
+          }
+        }
+      },
+      "models": {
+        "flat": {
+          "predictions": 256,
+          "candles": 768,
+          "ohlcMapePct": 0.6360382040698519,
+          "fieldMapePct": {
+            "o": 0.40687824493452185,
+            "h": 0.6933332411870389,
+            "l": 0.7720619203757884,
+            "c": 0.6718794097820585
+          },
+          "intervalsIssued": 768,
+          "hits": 606,
+          "closeIntervalCoveragePct": 78.90625,
+          "meanIntervalWidthPctOfLastClose": 1.987480064278688,
+          "thirdCloseMapePct": 0.8323438646846434,
+          "byStep": [
+            {
+              "step": 1,
+              "candles": 256,
+              "ohlcMapePct": 0.41401430868049627,
+              "fieldMapePct": {
+                "o": 0.03542487159445788,
+                "h": 0.5158391274277105,
+                "l": 0.5927233785028783,
+                "c": 0.5120698571969385
+              },
+              "intervalsIssued": 256,
+              "hits": 197,
+              "closeIntervalCoveragePct": 76.953125,
+              "meanIntervalWidthPctOfLastClose": 1.4290675289131758
+            },
+            {
+              "step": 2,
+              "candles": 256,
+              "ohlcMapePct": 0.6684039536098523,
+              "fieldMapePct": {
+                "o": 0.5095691946577914,
+                "h": 0.7011986281138953,
+                "l": 0.791623484203129,
+                "c": 0.6712245074645935
+              },
+              "intervalsIssued": 256,
+              "hits": 206,
+              "closeIntervalCoveragePct": 80.46875,
+              "meanIntervalWidthPctOfLastClose": 2.0323769217399126
+            },
+            {
+              "step": 3,
+              "candles": 256,
+              "ohlcMapePct": 0.8256963499192069,
+              "fieldMapePct": {
+                "o": 0.6756406685513163,
+                "h": 0.8629619680195106,
+                "l": 0.9318388984213576,
+                "c": 0.8323438646846434
+              },
+              "intervalsIssued": 256,
+              "hits": 203,
+              "closeIntervalCoveragePct": 79.296875,
+              "meanIntervalWidthPctOfLastClose": 2.5009957421829756
+            }
+          ]
+        },
+        "range": {
+          "predictions": 256,
+          "candles": 768,
+          "ohlcMapePct": 0.5680421026874503,
+          "fieldMapePct": {
+            "o": 0.40687824493452185,
+            "h": 0.5677639524554964,
+            "l": 0.6256468035777245,
+            "c": 0.6718794097820585
+          },
+          "intervalsIssued": 768,
+          "hits": 606,
+          "closeIntervalCoveragePct": 78.90625,
+          "meanIntervalWidthPctOfLastClose": 1.987480064278688,
+          "thirdCloseMapePct": 0.8323438646846434,
+          "byStep": [
+            {
+              "step": 1,
+              "candles": 256,
+              "ohlcMapePct": 0.31744429852348244,
+              "fieldMapePct": {
+                "o": 0.03542487159445788,
+                "h": 0.32278229976073036,
+                "l": 0.3995001655418029,
+                "c": 0.5120698571969385
+              },
+              "intervalsIssued": 256,
+              "hits": 197,
+              "closeIntervalCoveragePct": 76.953125,
+              "meanIntervalWidthPctOfLastClose": 1.4290675289131758
+            },
+            {
+              "step": 2,
+              "candles": 256,
+              "ohlcMapePct": 0.6077444714294786,
+              "fieldMapePct": {
+                "o": 0.5095691946577914,
+                "h": 0.5883201608667182,
+                "l": 0.6618640227288115,
+                "c": 0.6712245074645935
+              },
+              "intervalsIssued": 256,
+              "hits": 206,
+              "closeIntervalCoveragePct": 80.46875,
+              "meanIntervalWidthPctOfLastClose": 2.0323769217399126
+            },
+            {
+              "step": 3,
+              "candles": 256,
+              "ohlcMapePct": 0.7789375381093898,
+              "fieldMapePct": {
+                "o": 0.6756406685513163,
+                "h": 0.7921893967390407,
+                "l": 0.8155762224625592,
+                "c": 0.8323438646846434
+              },
+              "intervalsIssued": 256,
+              "hits": 203,
+              "closeIntervalCoveragePct": 79.296875,
+              "meanIntervalWidthPctOfLastClose": 2.5009957421829756
+            }
+          ]
+        },
+        "drift": {
+          "predictions": 256,
+          "candles": 768,
+          "ohlcMapePct": 0.5731403124716158,
+          "fieldMapePct": {
+            "o": 0.4078821860650505,
+            "h": 0.5749633205296055,
+            "l": 0.6354976055808859,
+            "c": 0.6742181377109215
+          },
+          "intervalsIssued": 768,
+          "hits": 606,
+          "closeIntervalCoveragePct": 78.90625,
+          "meanIntervalWidthPctOfLastClose": 1.987480064278688,
+          "thirdCloseMapePct": 0.8366908779936882,
+          "byStep": [
+            {
+              "step": 1,
+              "candles": 256,
+              "ohlcMapePct": 0.31671130988643587,
+              "fieldMapePct": {
+                "o": 0.03542487159445788,
+                "h": 0.32067826359542206,
+                "l": 0.39769644985134284,
+                "c": 0.5130456545045207
+              },
+              "intervalsIssued": 256,
+              "hits": 197,
+              "closeIntervalCoveragePct": 76.953125,
+              "meanIntervalWidthPctOfLastClose": 1.4290675289131758
+            },
+            {
+              "step": 2,
+              "candles": 256,
+              "ohlcMapePct": 0.6125027313740723,
+              "fieldMapePct": {
+                "o": 0.5104528538982609,
+                "h": 0.5920154045282532,
+                "l": 0.6746247864352196,
+                "c": 0.6729178806345556
+              },
+              "intervalsIssued": 256,
+              "hits": 206,
+              "closeIntervalCoveragePct": 80.46875,
+              "meanIntervalWidthPctOfLastClose": 2.0323769217399126
+            },
+            {
+              "step": 3,
+              "candles": 256,
+              "ohlcMapePct": 0.7902068961543395,
+              "fieldMapePct": {
+                "o": 0.6777688327024327,
+                "h": 0.8121962934651415,
+                "l": 0.8341715804560953,
+                "c": 0.8366908779936882
+              },
+              "intervalsIssued": 256,
+              "hits": 203,
+              "closeIntervalCoveragePct": 79.296875,
+              "meanIntervalWidthPctOfLastClose": 2.5009957421829756
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "bySymbol": {
+    "BTCUSDT": {
+      "flat": {
+        "predictions": 3328,
+        "candles": 9984,
+        "ohlcMapePct": 0.12099485351607218,
+        "fieldMapePct": {
+          "o": 0.07992460236416346,
+          "h": 0.12818085531427031,
+          "l": 0.1420153469834649,
+          "c": 0.13385860940239006
+        },
+        "intervalsIssued": 9984,
+        "hits": 7738,
+        "closeIntervalCoveragePct": 77.50400641025641,
+        "meanIntervalWidthPctOfLastClose": 0.39409105698775787,
+        "thirdCloseMapePct": 0.1618664569007249,
+        "byStep": [
+          {
+            "step": 1,
+            "candles": 3328,
+            "ohlcMapePct": 0.07609377649632201,
+            "fieldMapePct": {
+              "o": 0.00006330729248278461,
+              "h": 0.09598014647648422,
+              "l": 0.10471548814113148,
+              "c": 0.10361616407518957
+            },
+            "intervalsIssued": 3328,
+            "hits": 2524,
+            "closeIntervalCoveragePct": 75.84134615384616,
+            "meanIntervalWidthPctOfLastClose": 0.2843355224455356
+          },
+          {
+            "step": 2,
+            "candles": 3328,
+            "ohlcMapePct": 0.12973408718334964,
+            "fieldMapePct": {
+              "o": 0.10361533479909948,
+              "h": 0.13366282839085464,
+              "l": 0.1455649783121888,
+              "c": 0.1360932072312557
+            },
+            "intervalsIssued": 3328,
+            "hits": 2595,
+            "closeIntervalCoveragePct": 77.97475961538461,
+            "meanIntervalWidthPctOfLastClose": 0.40309471431834076
+          },
+          {
+            "step": 3,
+            "candles": 3328,
+            "ohlcMapePct": 0.15715669686854492,
+            "fieldMapePct": {
+              "o": 0.13609516500090812,
+              "h": 0.15489959107547213,
+              "l": 0.17576557449707447,
+              "c": 0.1618664569007249
+            },
+            "intervalsIssued": 3328,
+            "hits": 2619,
+            "closeIntervalCoveragePct": 78.69591346153847,
+            "meanIntervalWidthPctOfLastClose": 0.49484293419939723
+          }
+        ]
+      },
+      "range": {
+        "predictions": 3328,
+        "candles": 9984,
+        "ohlcMapePct": 0.1120333896018894,
+        "fieldMapePct": {
+          "o": 0.07992460236416346,
+          "h": 0.11303875212638403,
+          "l": 0.12131159451462004,
+          "c": 0.13385860940239006
+        },
+        "intervalsIssued": 9984,
+        "hits": 7738,
+        "closeIntervalCoveragePct": 77.50400641025641,
+        "meanIntervalWidthPctOfLastClose": 0.39409105698775787,
+        "thirdCloseMapePct": 0.1618664569007249,
+        "byStep": [
+          {
+            "step": 1,
+            "candles": 3328,
+            "ohlcMapePct": 0.0627834227575301,
+            "fieldMapePct": {
+              "o": 0.00006330729248278461,
+              "h": 0.07168852284888128,
+              "l": 0.07576569681356672,
+              "c": 0.10361616407518957
+            },
+            "intervalsIssued": 3328,
+            "hits": 2524,
+            "closeIntervalCoveragePct": 75.84134615384616,
+            "meanIntervalWidthPctOfLastClose": 0.2843355224455356
+          },
+          {
+            "step": 2,
+            "candles": 3328,
+            "ohlcMapePct": 0.12218990724130833,
+            "fieldMapePct": {
+              "o": 0.10361533479909948,
+              "h": 0.12108108188662278,
+              "l": 0.12797000504825534,
+              "c": 0.1360932072312557
+            },
+            "intervalsIssued": 3328,
+            "hits": 2595,
+            "closeIntervalCoveragePct": 77.97475961538461,
+            "meanIntervalWidthPctOfLastClose": 0.40309471431834076
+          },
+          {
+            "step": 3,
+            "candles": 3328,
+            "ohlcMapePct": 0.15112683880682978,
+            "fieldMapePct": {
+              "o": 0.13609516500090812,
+              "h": 0.14634665164364805,
+              "l": 0.16019908168203803,
+              "c": 0.1618664569007249
+            },
+            "intervalsIssued": 3328,
+            "hits": 2619,
+            "closeIntervalCoveragePct": 78.69591346153847,
+            "meanIntervalWidthPctOfLastClose": 0.49484293419939723
+          }
+        ]
+      },
+      "drift": {
+        "predictions": 3328,
+        "candles": 9984,
+        "ohlcMapePct": 0.11310187824832287,
+        "fieldMapePct": {
+          "o": 0.08002286539467329,
+          "h": 0.11523372782196126,
+          "l": 0.12308508116052685,
+          "c": 0.13406583861613008
+        },
+        "intervalsIssued": 9984,
+        "hits": 7738,
+        "closeIntervalCoveragePct": 77.50400641025641,
+        "meanIntervalWidthPctOfLastClose": 0.39409105698775787,
+        "thirdCloseMapePct": 0.16219333242994058,
+        "byStep": [
+          {
+            "step": 1,
+            "candles": 3328,
+            "ohlcMapePct": 0.06277962976765174,
+            "fieldMapePct": {
+              "o": 0.00006330729248278461,
+              "h": 0.07169111791542598,
+              "l": 0.07576226512052163,
+              "c": 0.10360182874217655
+            },
+            "intervalsIssued": 3328,
+            "hits": 2524,
+            "closeIntervalCoveragePct": 75.84134615384616,
+            "meanIntervalWidthPctOfLastClose": 0.2843355224455356
+          },
+          {
+            "step": 2,
+            "candles": 3328,
+            "ohlcMapePct": 0.12321854704401604,
+            "fieldMapePct": {
+              "o": 0.103601467330548,
+              "h": 0.12311405927771296,
+              "l": 0.12975630689153006,
+              "c": 0.13640235467627312
+            },
+            "intervalsIssued": 3328,
+            "hits": 2595,
+            "closeIntervalCoveragePct": 77.97475961538461,
+            "meanIntervalWidthPctOfLastClose": 0.40309471431834076
+          },
+          {
+            "step": 3,
+            "candles": 3328,
+            "ohlcMapePct": 0.15330745793330083,
+            "fieldMapePct": {
+              "o": 0.1364038215609891,
+              "h": 0.15089600627274485,
+              "l": 0.16373667146952883,
+              "c": 0.16219333242994058
+            },
+            "intervalsIssued": 3328,
+            "hits": 2619,
+            "closeIntervalCoveragePct": 78.69591346153847,
+            "meanIntervalWidthPctOfLastClose": 0.49484293419939723
+          }
+        ]
+      }
+    },
+    "GRAMUSDT": {
+      "flat": {
+        "predictions": 3328,
+        "candles": 9984,
+        "ohlcMapePct": 0.23787096267933797,
+        "fieldMapePct": {
+          "o": 0.16459821248501796,
+          "h": 0.255711021220748,
+          "l": 0.2745510127239001,
+          "c": 0.25662360428768577
+        },
+        "intervalsIssued": 9984,
+        "hits": 7718,
+        "closeIntervalCoveragePct": 77.3036858974359,
+        "meanIntervalWidthPctOfLastClose": 0.767100728705202,
+        "thirdCloseMapePct": 0.31353905490630296,
+        "byStep": [
+          {
+            "step": 1,
+            "candles": 3328,
+            "ohlcMapePct": 0.15929365991383732,
+            "fieldMapePct": {
+              "o": 0.037568789825701235,
+              "h": 0.19246152264599733,
+              "l": 0.21404934569979497,
+              "c": 0.19309498148385582
+            },
+            "intervalsIssued": 3328,
+            "hits": 2522,
+            "closeIntervalCoveragePct": 75.78125,
+            "meanIntervalWidthPctOfLastClose": 0.5604809718619859
+          },
+          {
+            "step": 2,
+            "candles": 3328,
+            "ohlcMapePct": 0.24937323511518422,
+            "fieldMapePct": {
+              "o": 0.1929040241513096,
+              "h": 0.26178424649121496,
+              "l": 0.2795678933453136,
+              "c": 0.2632367764728986
+            },
+            "intervalsIssued": 3328,
+            "hits": 2597,
+            "closeIntervalCoveragePct": 78.03485576923077,
+            "meanIntervalWidthPctOfLastClose": 0.7900555288499134
+          },
+          {
+            "step": 3,
+            "candles": 3328,
+            "ohlcMapePct": 0.3049459930089924,
+            "fieldMapePct": {
+              "o": 0.26332182347804306,
+              "h": 0.3128872945250318,
+              "l": 0.33003579912659176,
+              "c": 0.31353905490630296
+            },
+            "intervalsIssued": 3328,
+            "hits": 2599,
+            "closeIntervalCoveragePct": 78.09495192307692,
+            "meanIntervalWidthPctOfLastClose": 0.9507656854037067
+          }
+        ]
+      },
+      "range": {
+        "predictions": 3328,
+        "candles": 9984,
+        "ohlcMapePct": 0.21520030624679182,
+        "fieldMapePct": {
+          "o": 0.16459821248501796,
+          "h": 0.214853258389889,
+          "l": 0.22472614982457456,
+          "c": 0.25662360428768577
+        },
+        "intervalsIssued": 9984,
+        "hits": 7718,
+        "closeIntervalCoveragePct": 77.3036858974359,
+        "meanIntervalWidthPctOfLastClose": 0.767100728705202,
+        "thirdCloseMapePct": 0.31353905490630296,
+        "byStep": [
+          {
+            "step": 1,
+            "candles": 3328,
+            "ohlcMapePct": 0.12522392276816194,
+            "fieldMapePct": {
+              "o": 0.037568789825701235,
+              "h": 0.12950830822842355,
+              "l": 0.14072361153466711,
+              "c": 0.19309498148385582
+            },
+            "intervalsIssued": 3328,
+            "hits": 2522,
+            "closeIntervalCoveragePct": 75.78125,
+            "meanIntervalWidthPctOfLastClose": 0.5604809718619859
+          },
+          {
+            "step": 2,
+            "candles": 3328,
+            "ohlcMapePct": 0.22991465121503477,
+            "fieldMapePct": {
+              "o": 0.1929040241513096,
+              "h": 0.22698864165556865,
+              "l": 0.23652916258036222,
+              "c": 0.2632367764728986
+            },
+            "intervalsIssued": 3328,
+            "hits": 2597,
+            "closeIntervalCoveragePct": 78.03485576923077,
+            "meanIntervalWidthPctOfLastClose": 0.7900555288499134
+          },
+          {
+            "step": 3,
+            "candles": 3328,
+            "ohlcMapePct": 0.29046234475717875,
+            "fieldMapePct": {
+              "o": 0.26332182347804306,
+              "h": 0.28806282528567484,
+              "l": 0.2969256753586943,
+              "c": 0.31353905490630296
+            },
+            "intervalsIssued": 3328,
+            "hits": 2599,
+            "closeIntervalCoveragePct": 78.09495192307692,
+            "meanIntervalWidthPctOfLastClose": 0.9507656854037067
+          }
+        ]
+      },
+      "drift": {
+        "predictions": 3328,
+        "candles": 9984,
+        "ohlcMapePct": 0.2177085728376705,
+        "fieldMapePct": {
+          "o": 0.16533649326154945,
+          "h": 0.2185372994604846,
+          "l": 0.22884580800497062,
+          "c": 0.2581146906236773
+        },
+        "intervalsIssued": 9984,
+        "hits": 7718,
+        "closeIntervalCoveragePct": 77.3036858974359,
+        "meanIntervalWidthPctOfLastClose": 0.767100728705202,
+        "thirdCloseMapePct": 0.31587141085975295,
+        "byStep": [
+          {
+            "step": 1,
+            "candles": 3328,
+            "ohlcMapePct": 0.12518779105624062,
+            "fieldMapePct": {
+              "o": 0.037568789825701235,
+              "h": 0.12939749265305275,
+              "l": 0.1402039980515459,
+              "c": 0.19358088369466248
+            },
+            "intervalsIssued": 3328,
+            "hits": 2522,
+            "closeIntervalCoveragePct": 75.78125,
+            "meanIntervalWidthPctOfLastClose": 0.5604809718619859
+          },
+          {
+            "step": 2,
+            "candles": 3328,
+            "ohlcMapePct": 0.23229325665668077,
+            "fieldMapePct": {
+              "o": 0.19337078119174228,
+              "h": 0.2295898089377421,
+              "l": 0.24132065918062226,
+              "c": 0.26489177731661634
+            },
+            "intervalsIssued": 3328,
+            "hits": 2597,
+            "closeIntervalCoveragePct": 78.03485576923077,
+            "meanIntervalWidthPctOfLastClose": 0.7900555288499134
+          },
+          {
+            "step": 3,
+            "candles": 3328,
+            "ohlcMapePct": 0.2956446708000901,
+            "fieldMapePct": {
+              "o": 0.2650699087672048,
+              "h": 0.29662459679065895,
+              "l": 0.3050127667827437,
+              "c": 0.31587141085975295
+            },
+            "intervalsIssued": 3328,
+            "hits": 2599,
+            "closeIntervalCoveragePct": 78.09495192307692,
+            "meanIntervalWidthPctOfLastClose": 0.9507656854037067
+          }
+        ]
+      }
+    }
+  },
+  "micro": {
+    "flat": {
+      "predictions": 6656,
+      "candles": 19968,
+      "ohlcMapePct": 0.17943290809770507,
+      "fieldMapePct": {
+        "o": 0.1222614074245907,
+        "h": 0.19194593826750916,
+        "l": 0.20828317985368253,
+        "c": 0.19524110684503793
+      },
+      "intervalsIssued": 19968,
+      "hits": 15456,
+      "closeIntervalCoveragePct": 77.40384615384616,
+      "meanIntervalWidthPctOfLastClose": 0.5805958928464799,
+      "thirdCloseMapePct": 0.23770275590351392,
+      "byStep": [
+        {
+          "step": 1,
+          "candles": 6656,
+          "ohlcMapePct": 0.11769371820507969,
+          "fieldMapePct": {
+            "o": 0.01881604855909201,
+            "h": 0.14422083456124077,
+            "l": 0.15938241692046323,
+            "c": 0.1483555727795227
+          },
+          "intervalsIssued": 6656,
+          "hits": 5046,
+          "closeIntervalCoveragePct": 75.81129807692308,
+          "meanIntervalWidthPctOfLastClose": 0.42240824715376074
+        },
+        {
+          "step": 2,
+          "candles": 6656,
+          "ohlcMapePct": 0.18955366114926692,
+          "fieldMapePct": {
+            "o": 0.14825967947520452,
+            "h": 0.1977235374410348,
+            "l": 0.21256643582875115,
+            "c": 0.19966499185207717
+          },
+          "intervalsIssued": 6656,
+          "hits": 5192,
+          "closeIntervalCoveragePct": 78.0048076923077,
+          "meanIntervalWidthPctOfLastClose": 0.5965751215841271
+        },
+        {
+          "step": 3,
+          "candles": 6656,
+          "ohlcMapePct": 0.23105134493876858,
+          "fieldMapePct": {
+            "o": 0.1997084942394756,
+            "h": 0.2338934428002519,
+            "l": 0.25290068681183314,
+            "c": 0.23770275590351392
+          },
+          "intervalsIssued": 6656,
+          "hits": 5218,
+          "closeIntervalCoveragePct": 78.3954326923077,
+          "meanIntervalWidthPctOfLastClose": 0.722804309801552
+        }
+      ]
+    },
+    "range": {
+      "predictions": 6656,
+      "candles": 19968,
+      "ohlcMapePct": 0.1636168479243406,
+      "fieldMapePct": {
+        "o": 0.1222614074245907,
+        "h": 0.16394600525813652,
+        "l": 0.1730188721695973,
+        "c": 0.19524110684503793
+      },
+      "intervalsIssued": 19968,
+      "hits": 15456,
+      "closeIntervalCoveragePct": 77.40384615384616,
+      "meanIntervalWidthPctOfLastClose": 0.5805958928464799,
+      "thirdCloseMapePct": 0.23770275590351392,
+      "byStep": [
+        {
+          "step": 1,
+          "candles": 6656,
+          "ohlcMapePct": 0.09400367276284602,
+          "fieldMapePct": {
+            "o": 0.01881604855909201,
+            "h": 0.1005984155386524,
+            "l": 0.10824465417411694,
+            "c": 0.1483555727795227
+          },
+          "intervalsIssued": 6656,
+          "hits": 5046,
+          "closeIntervalCoveragePct": 75.81129807692308,
+          "meanIntervalWidthPctOfLastClose": 0.42240824715376074
+        },
+        {
+          "step": 2,
+          "candles": 6656,
+          "ohlcMapePct": 0.17605227922817154,
+          "fieldMapePct": {
+            "o": 0.14825967947520452,
+            "h": 0.17403486177109573,
+            "l": 0.18224958381430875,
+            "c": 0.19966499185207717
+          },
+          "intervalsIssued": 6656,
+          "hits": 5192,
+          "closeIntervalCoveragePct": 78.0048076923077,
+          "meanIntervalWidthPctOfLastClose": 0.5965751215841271
+        },
+        {
+          "step": 3,
+          "candles": 6656,
+          "ohlcMapePct": 0.22079459178200425,
+          "fieldMapePct": {
+            "o": 0.1997084942394756,
+            "h": 0.21720473846466143,
+            "l": 0.22856237852036618,
+            "c": 0.23770275590351392
+          },
+          "intervalsIssued": 6656,
+          "hits": 5218,
+          "closeIntervalCoveragePct": 78.3954326923077,
+          "meanIntervalWidthPctOfLastClose": 0.722804309801552
+        }
+      ]
+    },
+    "drift": {
+      "predictions": 6656,
+      "candles": 19968,
+      "ohlcMapePct": 0.1654052255429967,
+      "fieldMapePct": {
+        "o": 0.12267967932811136,
+        "h": 0.16688551364122292,
+        "l": 0.17596544458274874,
+        "c": 0.19609026461990367
+      },
+      "intervalsIssued": 19968,
+      "hits": 15456,
+      "closeIntervalCoveragePct": 77.40384615384616,
+      "meanIntervalWidthPctOfLastClose": 0.5805958928464799,
+      "thirdCloseMapePct": 0.23903237164484678,
+      "byStep": [
+        {
+          "step": 1,
+          "candles": 6656,
+          "ohlcMapePct": 0.09398371041194617,
+          "fieldMapePct": {
+            "o": 0.01881604855909201,
+            "h": 0.10054430528423935,
+            "l": 0.10798313158603377,
+            "c": 0.1485913562184195
+          },
+          "intervalsIssued": 6656,
+          "hits": 5046,
+          "closeIntervalCoveragePct": 75.81129807692308,
+          "meanIntervalWidthPctOfLastClose": 0.42240824715376074
+        },
+        {
+          "step": 2,
+          "candles": 6656,
+          "ohlcMapePct": 0.17775590185034837,
+          "fieldMapePct": {
+            "o": 0.14848612426114513,
+            "h": 0.17635193410772754,
+            "l": 0.18553848303607617,
+            "c": 0.20064706599644472
+          },
+          "intervalsIssued": 6656,
+          "hits": 5192,
+          "closeIntervalCoveragePct": 78.0048076923077,
+          "meanIntervalWidthPctOfLastClose": 0.5965751215841271
+        },
+        {
+          "step": 3,
+          "candles": 6656,
+          "ohlcMapePct": 0.22447606436669545,
+          "fieldMapePct": {
+            "o": 0.20073686516409694,
+            "h": 0.22376030153170184,
+            "l": 0.23437471912613628,
+            "c": 0.23903237164484678
+          },
+          "intervalsIssued": 6656,
+          "hits": 5218,
+          "closeIntervalCoveragePct": 78.3954326923077,
+          "meanIntervalWidthPctOfLastClose": 0.722804309801552
+        }
+      ]
+    }
+  },
+  "macro": {
+    "flat": {
+      "cellsWithForecasts": 4,
+      "ohlcMapePct": 0.32097834544206183,
+      "fieldMapePct": {
+        "o": 0.20790824393614357,
+        "h": 0.34083465403190355,
+        "l": 0.3915461494199073,
+        "c": 0.34362433438029305
+      },
+      "closeIntervalCoveragePct": 77.734375,
+      "meanIntervalWidthPctOfLastClose": 1.0098107176172488,
+      "thirdCloseMapePct": 0.4258832274362331,
+      "byStep": [
+        {
+          "step": 1,
+          "ohlcMapePct": 0.20814189742007588,
+          "fieldMapePct": {
+            "o": 0.01832553680869528,
+            "h": 0.2545214601965552,
+            "l": 0.29949237179590105,
+            "c": 0.26022822087915215
+          },
+          "closeIntervalCoveragePct": 76.42415364583333,
+          "meanIntervalWidthPctOfLastClose": 0.7299372260611166
+        },
+        {
+          "step": 2,
+          "ohlcMapePct": 0.3380063261874107,
+          "fieldMapePct": {
+            "o": 0.25960179236633996,
+            "h": 0.3494059631460676,
+            "l": 0.3982559944117414,
+            "c": 0.34476155482549387
+          },
+          "closeIntervalCoveragePct": 78.50748697916667,
+          "meanIntervalWidthPctOfLastClose": 1.0266065547693755
+        },
+        {
+          "step": 3,
+          "ohlcMapePct": 0.4167868127186989,
+          "fieldMapePct": {
+            "o": 0.3457974026333955,
+            "h": 0.4185765387530879,
+            "l": 0.4768900820520793,
+            "c": 0.4258832274362331
+          },
+          "closeIntervalCoveragePct": 78.271484375,
+          "meanIntervalWidthPctOfLastClose": 1.2728883720212538
+        }
+      ]
+    },
+    "range": {
+      "cellsWithForecasts": 4,
+      "ohlcMapePct": 0.2896789673220004,
+      "fieldMapePct": {
+        "o": 0.20790824393614357,
+        "h": 0.28573244248928087,
+        "l": 0.32145084848228406,
+        "c": 0.34362433438029305
+      },
+      "closeIntervalCoveragePct": 77.734375,
+      "meanIntervalWidthPctOfLastClose": 1.0098107176172488,
+      "thirdCloseMapePct": 0.4258832274362331,
+      "byStep": [
+        {
+          "step": 1,
+          "ohlcMapePct": 0.16337918941688032,
+          "fieldMapePct": {
+            "o": 0.01832553680869528,
+            "h": 0.16965907358582474,
+            "l": 0.2053039263938491,
+            "c": 0.26022822087915215
+          },
+          "closeIntervalCoveragePct": 76.42415364583333,
+          "meanIntervalWidthPctOfLastClose": 0.7299372260611166
+        },
+        {
+          "step": 2,
+          "ohlcMapePct": 0.31076124866070454,
+          "fieldMapePct": {
+            "o": 0.25960179236633996,
+            "h": 0.3019567112215363,
+            "l": 0.336724936229448,
+            "c": 0.34476155482549387
+          },
+          "closeIntervalCoveragePct": 78.50748697916667,
+          "meanIntervalWidthPctOfLastClose": 1.0266065547693755
+        },
+        {
+          "step": 3,
+          "ohlcMapePct": 0.3948964638884163,
+          "fieldMapePct": {
+            "o": 0.3457974026333955,
+            "h": 0.3855815426604817,
+            "l": 0.42232368282355515,
+            "c": 0.4258832274362331
+          },
+          "closeIntervalCoveragePct": 78.271484375,
+          "meanIntervalWidthPctOfLastClose": 1.2728883720212538
+        }
+      ]
+    },
+    "drift": {
+      "cellsWithForecasts": 4,
+      "ohlcMapePct": 0.29250249807622486,
+      "fieldMapePct": {
+        "o": 0.20843258805386394,
+        "h": 0.2898444013335273,
+        "l": 0.3270547396990365,
+        "c": 0.34467826321847195
+      },
+      "closeIntervalCoveragePct": 77.734375,
+      "meanIntervalWidthPctOfLastClose": 1.0098107176172488,
+      "thirdCloseMapePct": 0.42757036498296175,
+      "byStep": [
+        {
+          "step": 1,
+          "ohlcMapePct": 0.16318177330915423,
+          "fieldMapePct": {
+            "o": 0.01832553680869528,
+            "h": 0.1691480968555747,
+            "l": 0.2047487844236558,
+            "c": 0.26050467514869113
+          },
+          "closeIntervalCoveragePct": 76.42415364583333,
+          "meanIntervalWidthPctOfLastClose": 0.7299372260611166
+        },
+        {
+          "step": 2,
+          "ohlcMapePct": 0.31359673733223403,
+          "fieldMapePct": {
+            "o": 0.2598519131647631,
+            "h": 0.3046239098080189,
+            "l": 0.3439513768323913,
+            "c": 0.34595974952376285
+          },
+          "closeIntervalCoveragePct": 78.50748697916667,
+          "meanIntervalWidthPctOfLastClose": 1.0266065547693755
+        },
+        {
+          "step": 3,
+          "ohlcMapePct": 0.4007289835872865,
+          "fieldMapePct": {
+            "o": 0.3471203141881335,
+            "h": 0.39576119733698834,
+            "l": 0.43246405784106234,
+            "c": 0.42757036498296175
+          },
+          "closeIntervalCoveragePct": 78.271484375,
+          "meanIntervalWidthPctOfLastClose": 1.2728883720212538
+        }
+      ]
+    }
+  }
+}

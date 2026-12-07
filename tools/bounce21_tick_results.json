@@ -1,0 +1,1096 @@
+{
+  "metadata": {
+    "version": "2.1",
+    "protocol": "2.0 10-second aggTrades replay, common ready context, fresh stamp and 30 consecutive forward buckets; daily UTC reset",
+    "eventTime": "Clock is the end of each observed ten-second bucket; matching uses legacy bucket indices. A minute becomes visible only when its end is at or before this clock. Each minute transition can issue once on its first fresh common snapshot before the next minute closes.",
+    "outcomes": "Same-side unclaimed reference in previous 0..90s; return from the open of next bucket to close of the thirtieth; fees excluded.",
+    "coverage": "Eligible = fresh 10-second decision with legacy context and complete 5-minute outcome. Coverage = scored alerts / eligible. Continuous absence of prints is unobserved on tape.",
+    "units": "precision/recall/f1/coverage are fractions (0..1); returns basis points; delays seconds",
+    "checksum": {
+      "legacyChecker": "0e18dae764cd4b738b8bb882a602506fceea35b8b21afc16a269686f08ff0d5b",
+      "legacyModel": "5cde83ea9df261d73b3a5483de3500da0e269c0f4ab12dbe3f59a574378dd0c7",
+      "minuteModel": "c4934b51d7e13b083a881f344ee3ad322422198e0ac1ada2357f37a913d07228"
+    }
+  },
+  "periods": {
+    "development": {
+      "instruments": {
+        "BTCUSDT": {
+          "days": [
+            {
+              "date": "2026-11-03",
+              "alive": 8010,
+              "eligible": 7980,
+              "labels": 221,
+              "rows": 8640,
+              "states": {
+                "WAIT": 4873,
+                "EARLY": 870,
+                "CONFIRMED": 1817,
+                "CANCELLED": 420
+              },
+              "cancellations": {
+                "level_broken": 62,
+                "setup_expired": 8
+              }
+            },
+            {
+              "date": "2026-11-04",
+              "alive": 8010,
+              "eligible": 7980,
+              "labels": 199,
+              "rows": 8640,
+              "states": {
+                "WAIT": 4753,
+                "EARLY": 960,
+                "CONFIRMED": 1829,
+                "CANCELLED": 438
+              },
+              "cancellations": {
+                "level_broken": 65,
+                "setup_expired": 8
+              }
+            },
+            {
+              "date": "2026-11-05",
+              "alive": 8010,
+              "eligible": 7980,
+              "labels": 230,
+              "rows": 8640,
+              "states": {
+                "WAIT": 4794,
+                "EARLY": 1020,
+                "CONFIRMED": 1710,
+                "CANCELLED": 456
+              },
+              "cancellations": {
+                "level_broken": 66,
+                "setup_expired": 10
+              }
+            },
+            {
+              "date": "2026-11-06",
+              "alive": 8008,
+              "eligible": 7978,
+              "labels": 197,
+              "rows": 8640,
+              "states": {
+                "WAIT": 4527,
+                "EARLY": 1069,
+                "CONFIRMED": 1986,
+                "CANCELLED": 396
+              },
+              "cancellations": {
+                "level_broken": 54,
+                "setup_expired": 12
+              }
+            },
+            {
+              "date": "2026-11-07",
+              "alive": 8002,
+              "eligible": 7972,
+              "labels": 184,
+              "rows": 8640,
+              "states": {
+                "WAIT": 5036,
+                "EARLY": 954,
+                "CONFIRMED": 1623,
+                "CANCELLED": 359
+              },
+              "cancellations": {
+                "level_broken": 50,
+                "setup_expired": 10
+              }
+            },
+            {
+              "date": "2026-11-08",
+              "alive": 7998,
+              "eligible": 7938,
+              "labels": 177,
+              "rows": 8639,
+              "states": {
+                "WAIT": 4827,
+                "EARLY": 977,
+                "CONFIRMED": 1672,
+                "CANCELLED": 462
+              },
+              "cancellations": {
+                "level_broken": 64,
+                "setup_expired": 13
+              }
+            },
+            {
+              "date": "2026-11-09",
+              "alive": 8010,
+              "eligible": 7980,
+              "labels": 199,
+              "rows": 8640,
+              "states": {
+                "WAIT": 4855,
+                "EARLY": 858,
+                "CONFIRMED": 1848,
+                "CANCELLED": 419
+              },
+              "cancellations": {
+                "level_broken": 66,
+                "setup_expired": 4
+              }
+            }
+          ],
+          "metrics": {
+            "simpleConfirmed": {
+              "labels": 1407,
+              "eligible": 55808,
+              "alerts": 728,
+              "tp": 211,
+              "positive": 378,
+              "negative": 349,
+              "flat": 1,
+              "delaySeconds": 11700,
+              "sumBasisPoints": -212.00635538604968,
+              "fp": 517,
+              "fn": 1196,
+              "precision": 0.28983516483516486,
+              "recall": 0.1499644633972992,
+              "f1": 0.19765807962529275,
+              "coverage": 0.013044724770642202,
+              "meanDelaySeconds": 55.45023696682465,
+              "meanFiveMinuteReturnBasisPoints": -0.29121752113468363
+            },
+            "minuteEarly": {
+              "labels": 1407,
+              "eligible": 55808,
+              "alerts": 696,
+              "tp": 140,
+              "positive": 361,
+              "negative": 333,
+              "flat": 2,
+              "delaySeconds": 5380,
+              "sumBasisPoints": -582.0987039028589,
+              "fp": 556,
+              "fn": 1267,
+              "precision": 0.20114942528735633,
+              "recall": 0.09950248756218906,
+              "f1": 0.1331431288635283,
+              "coverage": 0.012471330275229358,
+              "meanDelaySeconds": 38.42857142857143,
+              "meanFiveMinuteReturnBasisPoints": -0.8363487125041076
+            },
+            "minuteConfirmed": {
+              "labels": 1407,
+              "eligible": 55808,
+              "alerts": 575,
+              "tp": 172,
+              "positive": 294,
+              "negative": 279,
+              "flat": 2,
+              "delaySeconds": 10470,
+              "sumBasisPoints": -285.1955045976928,
+              "fp": 403,
+              "fn": 1235,
+              "precision": 0.2991304347826087,
+              "recall": 0.12224591329068941,
+              "f1": 0.17356205852674067,
+              "coverage": 0.01030318233944954,
+              "meanDelaySeconds": 60.872093023255815,
+              "meanFiveMinuteReturnBasisPoints": -0.49599218190903094
+            },
+            "legacyBounce": {
+              "labels": 1407,
+              "eligible": 55808,
+              "alerts": 223,
+              "tp": 154,
+              "positive": 122,
+              "negative": 101,
+              "flat": 0,
+              "delaySeconds": 5850,
+              "sumBasisPoints": 144.3653950376156,
+              "fp": 69,
+              "fn": 1253,
+              "precision": 0.6905829596412556,
+              "recall": 0.10945273631840796,
+              "f1": 0.18895705521472392,
+              "coverage": 0.003995842889908257,
+              "meanDelaySeconds": 37.98701298701299,
+              "meanFiveMinuteReturnBasisPoints": 0.647378453083478
+            },
+            "legacyJournal": {
+              "labels": 1407,
+              "eligible": 55808,
+              "alerts": 43,
+              "tp": 12,
+              "positive": 25,
+              "negative": 18,
+              "flat": 0,
+              "delaySeconds": 570,
+              "sumBasisPoints": 184.98637835130506,
+              "fp": 31,
+              "fn": 1395,
+              "precision": 0.27906976744186046,
+              "recall": 0.008528784648187633,
+              "f1": 0.016551724137931035,
+              "coverage": 0.0007704988532110092,
+              "meanDelaySeconds": 47.5,
+              "meanFiveMinuteReturnBasisPoints": 4.3020087988675595
+            }
+          }
+        },
+        "GRAMUSDT": {
+          "days": [
+            {
+              "date": "2026-11-03",
+              "alive": 4526,
+              "eligible": 578,
+              "labels": 15,
+              "rows": 6871,
+              "states": {
+                "WAIT": 290,
+                "EARLY": 82,
+                "CONFIRMED": 163,
+                "CANCELLED": 43
+              },
+              "cancellations": {
+                "level_broken": 8
+              }
+            },
+            {
+              "date": "2026-11-04",
+              "alive": 4739,
+              "eligible": 286,
+              "labels": 6,
+              "rows": 7093,
+              "states": {
+                "WAIT": 159,
+                "EARLY": 31,
+                "CONFIRMED": 65,
+                "CANCELLED": 31
+              },
+              "cancellations": {
+                "level_broken": 5
+              }
+            },
+            {
+              "date": "2026-11-05",
+              "alive": 5208,
+              "eligible": 1108,
+              "labels": 24,
+              "rows": 7408,
+              "states": {
+                "WAIT": 586,
+                "EARLY": 166,
+                "CONFIRMED": 288,
+                "CANCELLED": 68
+              },
+              "cancellations": {
+                "setup_expired": 5,
+                "level_broken": 9
+              }
+            },
+            {
+              "date": "2026-11-06",
+              "alive": 4819,
+              "eligible": 324,
+              "labels": 6,
+              "rows": 7527,
+              "states": {
+                "WAIT": 227,
+                "EARLY": 33,
+                "CONFIRMED": 30,
+                "CANCELLED": 34
+              },
+              "cancellations": {
+                "level_broken": 4,
+                "setup_expired": 2
+              }
+            },
+            {
+              "date": "2026-11-07",
+              "alive": 4451,
+              "eligible": 227,
+              "labels": 3,
+              "rows": 6954,
+              "states": {
+                "WAIT": 105,
+                "EARLY": 28,
+                "CONFIRMED": 80,
+                "CANCELLED": 14
+              },
+              "cancellations": {
+                "setup_expired": 1,
+                "level_broken": 2
+              }
+            },
+            {
+              "date": "2026-11-08",
+              "alive": 4795,
+              "eligible": 383,
+              "labels": 11,
+              "rows": 7081,
+              "states": {
+                "WAIT": 286,
+                "EARLY": 39,
+                "CONFIRMED": 46,
+                "CANCELLED": 12
+              },
+              "cancellations": {
+                "setup_expired": 1,
+                "level_broken": 1
+              }
+            },
+            {
+              "date": "2026-11-09",
+              "alive": 4888,
+              "eligible": 369,
+              "labels": 3,
+              "rows": 7240,
+              "states": {
+                "WAIT": 219,
+                "EARLY": 37,
+                "CONFIRMED": 90,
+                "CANCELLED": 23
+              },
+              "cancellations": {
+                "setup_expired": 1,
+                "level_broken": 4
+              }
+            }
+          ],
+          "metrics": {
+            "simpleConfirmed": {
+              "labels": 68,
+              "eligible": 3275,
+              "alerts": 59,
+              "tp": 12,
+              "positive": 29,
+              "negative": 24,
+              "flat": 6,
+              "delaySeconds": 660,
+              "sumBasisPoints": -70.78500775430152,
+              "fp": 47,
+              "fn": 56,
+              "precision": 0.2033898305084746,
+              "recall": 0.17647058823529413,
+              "f1": 0.1889763779527559,
+              "coverage": 0.01801526717557252,
+              "meanDelaySeconds": 55,
+              "meanFiveMinuteReturnBasisPoints": -1.1997458941407038
+            },
+            "minuteEarly": {
+              "labels": 68,
+              "eligible": 3275,
+              "alerts": 49,
+              "tp": 2,
+              "positive": 21,
+              "negative": 22,
+              "flat": 6,
+              "delaySeconds": 50,
+              "sumBasisPoints": -314.2434806605476,
+              "fp": 47,
+              "fn": 66,
+              "precision": 0.04081632653061224,
+              "recall": 0.029411764705882353,
+              "f1": 0.03418803418803419,
+              "coverage": 0.014961832061068702,
+              "meanDelaySeconds": 25,
+              "meanFiveMinuteReturnBasisPoints": -6.413132258378523
+            },
+            "minuteConfirmed": {
+              "labels": 68,
+              "eligible": 3275,
+              "alerts": 45,
+              "tp": 8,
+              "positive": 16,
+              "negative": 24,
+              "flat": 5,
+              "delaySeconds": 410,
+              "sumBasisPoints": -432.77836464455146,
+              "fp": 37,
+              "fn": 60,
+              "precision": 0.17777777777777778,
+              "recall": 0.11764705882352941,
+              "f1": 0.1415929203539823,
+              "coverage": 0.013740458015267175,
+              "meanDelaySeconds": 51.25,
+              "meanFiveMinuteReturnBasisPoints": -9.617296992101144
+            },
+            "legacyBounce": {
+              "labels": 68,
+              "eligible": 3275,
+              "alerts": 13,
+              "tp": 9,
+              "positive": 7,
+              "negative": 5,
+              "flat": 1,
+              "delaySeconds": 240,
+              "sumBasisPoints": 127.53942995288648,
+              "fp": 4,
+              "fn": 59,
+              "precision": 0.6923076923076923,
+              "recall": 0.1323529411764706,
+              "f1": 0.2222222222222222,
+              "coverage": 0.003969465648854962,
+              "meanDelaySeconds": 26.666666666666668,
+              "meanFiveMinuteReturnBasisPoints": 9.810725380991268
+            },
+            "legacyJournal": {
+              "labels": 68,
+              "eligible": 3275,
+              "alerts": 3,
+              "tp": 0,
+              "positive": 0,
+              "negative": 2,
+              "flat": 1,
+              "delaySeconds": 0,
+              "sumBasisPoints": -90.2234127882906,
+              "fp": 3,
+              "fn": 68,
+              "precision": 0,
+              "recall": 0,
+              "f1": 0,
+              "coverage": 0.000916030534351145,
+              "meanDelaySeconds": null,
+              "meanFiveMinuteReturnBasisPoints": -30.074470929430202
+            }
+          }
+        }
+      },
+      "pooled": {
+        "simpleConfirmed": {
+          "labels": 1475,
+          "eligible": 59083,
+          "alerts": 787,
+          "tp": 223,
+          "positive": 407,
+          "negative": 373,
+          "flat": 7,
+          "delaySeconds": 12360,
+          "sumBasisPoints": -282.7913631403512,
+          "fp": 564,
+          "fn": 1252,
+          "precision": 0.2833545108005083,
+          "recall": 0.1511864406779661,
+          "f1": 0.1971706454465075,
+          "coverage": 0.01332024440194303,
+          "meanDelaySeconds": 55.426008968609864,
+          "meanFiveMinuteReturnBasisPoints": -0.3593282886154399
+        },
+        "minuteEarly": {
+          "labels": 1475,
+          "eligible": 59083,
+          "alerts": 745,
+          "tp": 142,
+          "positive": 382,
+          "negative": 355,
+          "flat": 8,
+          "delaySeconds": 5430,
+          "sumBasisPoints": -896.3421845634066,
+          "fp": 603,
+          "fn": 1333,
+          "precision": 0.1906040268456376,
+          "recall": 0.09627118644067796,
+          "f1": 0.12792792792792793,
+          "coverage": 0.012609380024711,
+          "meanDelaySeconds": 38.23943661971831,
+          "meanFiveMinuteReturnBasisPoints": -1.20314387189719
+        },
+        "minuteConfirmed": {
+          "labels": 1475,
+          "eligible": 59083,
+          "alerts": 620,
+          "tp": 180,
+          "positive": 310,
+          "negative": 303,
+          "flat": 7,
+          "delaySeconds": 10880,
+          "sumBasisPoints": -717.9738692422443,
+          "fp": 440,
+          "fn": 1295,
+          "precision": 0.2903225806451613,
+          "recall": 0.12203389830508475,
+          "f1": 0.1718377088305489,
+          "coverage": 0.01049371223532996,
+          "meanDelaySeconds": 60.44444444444444,
+          "meanFiveMinuteReturnBasisPoints": -1.1580223697455554
+        },
+        "legacyBounce": {
+          "labels": 1475,
+          "eligible": 59083,
+          "alerts": 236,
+          "tp": 163,
+          "positive": 129,
+          "negative": 106,
+          "flat": 1,
+          "delaySeconds": 6090,
+          "sumBasisPoints": 271.9048249905021,
+          "fp": 73,
+          "fn": 1312,
+          "precision": 0.690677966101695,
+          "recall": 0.11050847457627119,
+          "f1": 0.19053185271770895,
+          "coverage": 0.003994380786351404,
+          "meanDelaySeconds": 37.36196319018405,
+          "meanFiveMinuteReturnBasisPoints": 1.1521390889428056
+        },
+        "legacyJournal": {
+          "labels": 1475,
+          "eligible": 59083,
+          "alerts": 46,
+          "tp": 12,
+          "positive": 25,
+          "negative": 20,
+          "flat": 1,
+          "delaySeconds": 570,
+          "sumBasisPoints": 94.76296556301446,
+          "fp": 34,
+          "fn": 1463,
+          "precision": 0.2608695652173913,
+          "recall": 0.008135593220338983,
+          "f1": 0.015779092702169626,
+          "coverage": 0.0007785657464922228,
+          "meanDelaySeconds": 47.5,
+          "meanFiveMinuteReturnBasisPoints": 2.0600644687611838
+        }
+      }
+    },
+    "holdout": {
+      "instruments": {
+        "BTCUSDT": {
+          "days": [
+            {
+              "date": "2026-11-10",
+              "alive": 8010,
+              "eligible": 7980,
+              "labels": 202,
+              "rows": 8640,
+              "states": {
+                "WAIT": 4865,
+                "EARLY": 918,
+                "CONFIRMED": 1777,
+                "CANCELLED": 420
+              },
+              "cancellations": {
+                "level_broken": 62,
+                "setup_expired": 8
+              }
+            },
+            {
+              "date": "2026-11-11",
+              "alive": 8010,
+              "eligible": 7980,
+              "labels": 208,
+              "rows": 8640,
+              "states": {
+                "WAIT": 4607,
+                "EARLY": 1026,
+                "CONFIRMED": 1939,
+                "CANCELLED": 408
+              },
+              "cancellations": {
+                "level_broken": 60,
+                "setup_expired": 8
+              }
+            },
+            {
+              "date": "2026-11-12",
+              "alive": 8009,
+              "eligible": 7979,
+              "labels": 212,
+              "rows": 8640,
+              "states": {
+                "WAIT": 4685,
+                "EARLY": 1092,
+                "CONFIRMED": 1686,
+                "CANCELLED": 516
+              },
+              "cancellations": {
+                "level_broken": 74,
+                "setup_expired": 12
+              }
+            },
+            {
+              "date": "2026-11-13",
+              "alive": 8010,
+              "eligible": 7980,
+              "labels": 195,
+              "rows": 8640,
+              "states": {
+                "WAIT": 4338,
+                "EARLY": 1104,
+                "CONFIRMED": 2100,
+                "CANCELLED": 438
+              },
+              "cancellations": {
+                "level_broken": 68,
+                "setup_expired": 5
+              }
+            },
+            {
+              "date": "2026-11-14",
+              "alive": 8010,
+              "eligible": 7980,
+              "labels": 191,
+              "rows": 8640,
+              "states": {
+                "WAIT": 4793,
+                "EARLY": 943,
+                "CONFIRMED": 1866,
+                "CANCELLED": 378
+              },
+              "cancellations": {
+                "level_broken": 53,
+                "setup_expired": 10
+              }
+            },
+            {
+              "date": "2026-11-15",
+              "alive": 8010,
+              "eligible": 7980,
+              "labels": 169,
+              "rows": 8640,
+              "states": {
+                "WAIT": 4584,
+                "EARLY": 894,
+                "CONFIRMED": 2166,
+                "CANCELLED": 336
+              },
+              "cancellations": {
+                "level_broken": 53,
+                "setup_expired": 3
+              }
+            },
+            {
+              "date": "2026-11-16",
+              "alive": 8010,
+              "eligible": 7980,
+              "labels": 207,
+              "rows": 8640,
+              "states": {
+                "WAIT": 4465,
+                "EARLY": 1056,
+                "CONFIRMED": 2057,
+                "CANCELLED": 402
+              },
+              "cancellations": {
+                "level_broken": 58,
+                "setup_expired": 9
+              }
+            }
+          ],
+          "metrics": {
+            "simpleConfirmed": {
+              "labels": 1384,
+              "eligible": 55859,
+              "alerts": 769,
+              "tp": 228,
+              "positive": 407,
+              "negative": 362,
+              "flat": 0,
+              "delaySeconds": 11290,
+              "sumBasisPoints": 363.5565164075563,
+              "fp": 541,
+              "fn": 1156,
+              "precision": 0.2964889466840052,
+              "recall": 0.16473988439306358,
+              "f1": 0.21179749187180677,
+              "coverage": 0.013766805707227126,
+              "meanDelaySeconds": 49.51754385964912,
+              "meanFiveMinuteReturnBasisPoints": 0.47276530092009916
+            },
+            "minuteEarly": {
+              "labels": 1384,
+              "eligible": 55859,
+              "alerts": 706,
+              "tp": 147,
+              "positive": 375,
+              "negative": 331,
+              "flat": 0,
+              "delaySeconds": 4850,
+              "sumBasisPoints": 121.17265780623569,
+              "fp": 559,
+              "fn": 1237,
+              "precision": 0.20821529745042494,
+              "recall": 0.10621387283236994,
+              "f1": 0.14066985645933014,
+              "coverage": 0.012638965967883421,
+              "meanDelaySeconds": 32.993197278911566,
+              "meanFiveMinuteReturnBasisPoints": 0.17163265978220352
+            },
+            "minuteConfirmed": {
+              "labels": 1384,
+              "eligible": 55859,
+              "alerts": 628,
+              "tp": 163,
+              "positive": 313,
+              "negative": 315,
+              "flat": 0,
+              "delaySeconds": 10120,
+              "sumBasisPoints": -283.8198513375988,
+              "fp": 465,
+              "fn": 1221,
+              "precision": 0.25955414012738853,
+              "recall": 0.11777456647398844,
+              "f1": 0.16202783300198806,
+              "coverage": 0.011242592957267405,
+              "meanDelaySeconds": 62.08588957055215,
+              "meanFiveMinuteReturnBasisPoints": -0.45194243843566684
+            },
+            "legacyBounce": {
+              "labels": 1384,
+              "eligible": 55859,
+              "alerts": 228,
+              "tp": 142,
+              "positive": 125,
+              "negative": 103,
+              "flat": 0,
+              "delaySeconds": 5320,
+              "sumBasisPoints": 468.46561703426056,
+              "fp": 86,
+              "fn": 1242,
+              "precision": 0.6228070175438597,
+              "recall": 0.10260115606936417,
+              "f1": 0.1761786600496278,
+              "coverage": 0.004081705723339122,
+              "meanDelaySeconds": 37.46478873239437,
+              "meanFiveMinuteReturnBasisPoints": 2.0546737589221955
+            },
+            "legacyJournal": {
+              "labels": 1384,
+              "eligible": 55859,
+              "alerts": 61,
+              "tp": 10,
+              "positive": 31,
+              "negative": 30,
+              "flat": 0,
+              "delaySeconds": 480,
+              "sumBasisPoints": -174.65488695231014,
+              "fp": 51,
+              "fn": 1374,
+              "precision": 0.16393442622950818,
+              "recall": 0.0072254335260115606,
+              "f1": 0.01384083044982699,
+              "coverage": 0.0010920353031740632,
+              "meanDelaySeconds": 48,
+              "meanFiveMinuteReturnBasisPoints": -2.863194868070658
+            }
+          }
+        },
+        "GRAMUSDT": {
+          "days": [
+            {
+              "date": "2026-11-10",
+              "alive": 6673,
+              "eligible": 3046,
+              "labels": 54,
+              "rows": 8216,
+              "states": {
+                "WAIT": 1845,
+                "EARLY": 402,
+                "CONFIRMED": 569,
+                "CANCELLED": 230
+              },
+              "cancellations": {
+                "level_broken": 33,
+                "setup_expired": 7
+              }
+            },
+            {
+              "date": "2026-11-11",
+              "alive": 7171,
+              "eligible": 5154,
+              "labels": 95,
+              "rows": 8451,
+              "states": {
+                "WAIT": 2995,
+                "EARLY": 630,
+                "CONFIRMED": 1198,
+                "CANCELLED": 331
+              },
+              "cancellations": {
+                "level_broken": 50,
+                "setup_expired": 8
+              }
+            },
+            {
+              "date": "2026-11-12",
+              "alive": 7487,
+              "eligible": 6010,
+              "labels": 133,
+              "rows": 8539,
+              "states": {
+                "WAIT": 3372,
+                "EARLY": 787,
+                "CONFIRMED": 1493,
+                "CANCELLED": 358
+              },
+              "cancellations": {
+                "level_broken": 51,
+                "setup_expired": 10
+              }
+            },
+            {
+              "date": "2026-11-13",
+              "alive": 6836,
+              "eligible": 3268,
+              "labels": 72,
+              "rows": 8347,
+              "states": {
+                "WAIT": 1628,
+                "EARLY": 528,
+                "CONFIRMED": 946,
+                "CANCELLED": 166
+              },
+              "cancellations": {
+                "level_broken": 28,
+                "setup_expired": 3
+              }
+            },
+            {
+              "date": "2026-11-14",
+              "alive": 6343,
+              "eligible": 2428,
+              "labels": 53,
+              "rows": 8141,
+              "states": {
+                "WAIT": 1201,
+                "EARLY": 334,
+                "CONFIRMED": 780,
+                "CANCELLED": 113
+              },
+              "cancellations": {
+                "setup_expired": 4,
+                "level_broken": 17
+              }
+            },
+            {
+              "date": "2026-11-15",
+              "alive": 5201,
+              "eligible": 476,
+              "labels": 5,
+              "rows": 7496,
+              "states": {
+                "WAIT": 275,
+                "EARLY": 83,
+                "CONFIRMED": 90,
+                "CANCELLED": 28
+              },
+              "cancellations": {
+                "level_broken": 5
+              }
+            },
+            {
+              "date": "2026-11-16",
+              "alive": 5438,
+              "eligible": 417,
+              "labels": 3,
+              "rows": 7508,
+              "states": {
+                "WAIT": 188,
+                "EARLY": 93,
+                "CONFIRMED": 111,
+                "CANCELLED": 25
+              },
+              "cancellations": {
+                "setup_expired": 1,
+                "level_broken": 4
+              }
+            }
+          ],
+          "metrics": {
+            "simpleConfirmed": {
+              "labels": 415,
+              "eligible": 20799,
+              "alerts": 375,
+              "tp": 65,
+              "positive": 147,
+              "negative": 187,
+              "flat": 41,
+              "delaySeconds": 3450,
+              "sumBasisPoints": -2144.362424636834,
+              "fp": 310,
+              "fn": 350,
+              "precision": 0.17333333333333334,
+              "recall": 0.1566265060240964,
+              "f1": 0.16455696202531644,
+              "coverage": 0.018029712966969567,
+              "meanDelaySeconds": 53.07692307692308,
+              "meanFiveMinuteReturnBasisPoints": -5.718299799031557
+            },
+            "minuteEarly": {
+              "labels": 415,
+              "eligible": 20799,
+              "alerts": 306,
+              "tp": 41,
+              "positive": 131,
+              "negative": 151,
+              "flat": 24,
+              "delaySeconds": 1340,
+              "sumBasisPoints": -1281.432643126306,
+              "fp": 265,
+              "fn": 374,
+              "precision": 0.13398692810457516,
+              "recall": 0.09879518072289156,
+              "f1": 0.11373092926490985,
+              "coverage": 0.014712245781047165,
+              "meanDelaySeconds": 32.68292682926829,
+              "meanFiveMinuteReturnBasisPoints": -4.187688376229758
+            },
+            "minuteConfirmed": {
+              "labels": 415,
+              "eligible": 20799,
+              "alerts": 268,
+              "tp": 54,
+              "positive": 113,
+              "negative": 131,
+              "flat": 24,
+              "delaySeconds": 3090,
+              "sumBasisPoints": -1125.610294814737,
+              "fp": 214,
+              "fn": 361,
+              "precision": 0.20149253731343283,
+              "recall": 0.13012048192771083,
+              "f1": 0.1581259150805271,
+              "coverage": 0.012885234867060917,
+              "meanDelaySeconds": 57.22222222222222,
+              "meanFiveMinuteReturnBasisPoints": -4.200038413487825
+            },
+            "legacyBounce": {
+              "labels": 415,
+              "eligible": 20799,
+              "alerts": 56,
+              "tp": 36,
+              "positive": 27,
+              "negative": 24,
+              "flat": 5,
+              "delaySeconds": 1200,
+              "sumBasisPoints": 221.21809757046145,
+              "fp": 20,
+              "fn": 379,
+              "precision": 0.6428571428571429,
+              "recall": 0.08674698795180723,
+              "f1": 0.15286624203821655,
+              "coverage": 0.0026924371364007884,
+              "meanDelaySeconds": 33.333333333333336,
+              "meanFiveMinuteReturnBasisPoints": 3.9503231709010973
+            },
+            "legacyJournal": {
+              "labels": 415,
+              "eligible": 20799,
+              "alerts": 31,
+              "tp": 4,
+              "positive": 16,
+              "negative": 10,
+              "flat": 5,
+              "delaySeconds": 210,
+              "sumBasisPoints": 270.9597907185491,
+              "fp": 27,
+              "fn": 411,
+              "precision": 0.12903225806451613,
+              "recall": 0.00963855421686747,
+              "f1": 0.017937219730941704,
+              "coverage": 0.0014904562719361507,
+              "meanDelaySeconds": 52.5,
+              "meanFiveMinuteReturnBasisPoints": 8.740638410275777
+            }
+          }
+        }
+      },
+      "pooled": {
+        "simpleConfirmed": {
+          "labels": 1799,
+          "eligible": 76658,
+          "alerts": 1144,
+          "tp": 293,
+          "positive": 554,
+          "negative": 549,
+          "flat": 41,
+          "delaySeconds": 14740,
+          "sumBasisPoints": -1780.8059082292777,
+          "fp": 851,
+          "fn": 1506,
+          "precision": 0.2561188811188811,
+          "recall": 0.16286826014452474,
+          "f1": 0.19911654774040094,
+          "coverage": 0.014923426126431683,
+          "meanDelaySeconds": 50.30716723549488,
+          "meanFiveMinuteReturnBasisPoints": -1.5566485211794385
+        },
+        "minuteEarly": {
+          "labels": 1799,
+          "eligible": 76658,
+          "alerts": 1012,
+          "tp": 188,
+          "positive": 506,
+          "negative": 482,
+          "flat": 24,
+          "delaySeconds": 6190,
+          "sumBasisPoints": -1160.2599853200702,
+          "fp": 824,
+          "fn": 1611,
+          "precision": 0.1857707509881423,
+          "recall": 0.10450250138966093,
+          "f1": 0.13376022767698328,
+          "coverage": 0.013201492342612644,
+          "meanDelaySeconds": 32.92553191489362,
+          "meanFiveMinuteReturnBasisPoints": -1.1465019617787255
+        },
+        "minuteConfirmed": {
+          "labels": 1799,
+          "eligible": 76658,
+          "alerts": 896,
+          "tp": 217,
+          "positive": 426,
+          "negative": 446,
+          "flat": 24,
+          "delaySeconds": 13210,
+          "sumBasisPoints": -1409.4301461523357,
+          "fp": 679,
+          "fn": 1582,
+          "precision": 0.2421875,
+          "recall": 0.12062256809338522,
+          "f1": 0.16103896103896104,
+          "coverage": 0.011688277805317122,
+          "meanDelaySeconds": 60.87557603686636,
+          "meanFiveMinuteReturnBasisPoints": -1.5730247166878748
+        },
+        "legacyBounce": {
+          "labels": 1799,
+          "eligible": 76658,
+          "alerts": 284,
+          "tp": 178,
+          "positive": 152,
+          "negative": 127,
+          "flat": 5,
+          "delaySeconds": 6520,
+          "sumBasisPoints": 689.683714604722,
+          "fp": 106,
+          "fn": 1621,
+          "precision": 0.6267605633802817,
+          "recall": 0.09894385769872151,
+          "f1": 0.17090734517522804,
+          "coverage": 0.0037047666257924807,
+          "meanDelaySeconds": 36.62921348314607,
+          "meanFiveMinuteReturnBasisPoints": 2.428463783819444
+        },
+        "legacyJournal": {
+          "labels": 1799,
+          "eligible": 76658,
+          "alerts": 92,
+          "tp": 14,
+          "positive": 47,
+          "negative": 40,
+          "flat": 5,
+          "delaySeconds": 690,
+          "sumBasisPoints": 96.30490376623894,
+          "fp": 78,
+          "fn": 1785,
+          "precision": 0.15217391304347827,
+          "recall": 0.007782101167315175,
+          "f1": 0.014806980433632998,
+          "coverage": 0.0012001356675102402,
+          "meanDelaySeconds": 49.285714285714285,
+          "meanFiveMinuteReturnBasisPoints": 1.0467924322417275
+        }
+      }
+    }
+  }
+}

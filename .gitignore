@@ -1,0 +1,15 @@
+.env
+secrets/
+*.p8
+*.p12
+*.mobileprovision
+.venv/
+__pycache__/
+*.sqlite3*
+ios/build/
+xcuserdata/
+build/
+replay-data/
+*.ipa
+*.xcarchive/
+.DS_Store

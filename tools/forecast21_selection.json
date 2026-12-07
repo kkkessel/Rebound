@@ -1,0 +1,25 @@
+{
+  "decision": "Use range. Persist the latest close at all three leads with recent median high/open and low/open ratios. Reject drift as the default.",
+  "completedSplit": "development",
+  "holdoutReadAtDecision": false,
+  "models": [
+    "flat",
+    "range",
+    "drift"
+  ],
+  "window": 48,
+  "uncertainty": "0.10/0.90 empirical quantiles of 120 past changes, separately for each lead; only BTCUSDT/GRAMUSDT, 5m/1h; no guarantee of future coverage.",
+  "developmentOrigins": 6656,
+  "developmentMacroOHLC": {
+    "flat": 0.32097834544206183,
+    "range": 0.2896789673220004,
+    "drift": 0.29250249807622486
+  },
+  "developmentMacroThirdClose": {
+    "flat": 0.4258832274362331,
+    "range": 0.4258832274362331,
+    "drift": 0.42757036498296175
+  },
+  "engineSHA256": "622aadb8294ee005433a63837430e330bd3fc498aa67846ed09bc320c277542d",
+  "developmentResultSHA256": "07b53154c30ac2f78c8e8467a53a1137a4d69ae40ebd22a82d4e33bc0275291f"
+}

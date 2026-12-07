@@ -1,0 +1,98 @@
+[
+  {
+    "archive": "BTCUSDT-5m-2026-10.zip",
+    "source": "https://data.binance.vision/data/futures/um/monthly/klines/BTCUSDT/5m/BTCUSDT-5m-2026-10.zip",
+    "sha256": "31dcc9c67516101f495ef9e290d271dd87b592d323dcb9aba50a5535c50d1d8d",
+    "rows": 8928,
+    "start": 1790812800000,
+    "end": 1793491199999
+  },
+  {
+    "archive": "BTCUSDT-5m-2026-11.zip",
+    "source": "https://data.binance.vision/data/futures/um/monthly/klines/BTCUSDT/5m/BTCUSDT-5m-2026-11.zip",
+    "sha256": "31f7e716ad098363e4ee8a16a62925e5832cc97d9e856a59149b79d96fccfca8",
+    "rows": 8640,
+    "start": 1793491200000,
+    "end": 1796083199999
+  },
+  {
+    "archive": "BTCUSDT-5m-2026-12-01.zip",
+    "source": "https://data.binance.vision/data/futures/um/daily/klines/BTCUSDT/5m/BTCUSDT-5m-2026-12-01.zip",
+    "sha256": "8d4e6a7707198f01e2a49e01a3dab018f0f642170204350b44260a1d53239231",
+    "rows": 288,
+    "start": 1796083200000,
+    "end": 1796169599999
+  },
+  {
+    "archive": "BTCUSDT-1h-2026-10.zip",
+    "source": "https://data.binance.vision/data/futures/um/monthly/klines/BTCUSDT/1h/BTCUSDT-1h-2026-10.zip",
+    "sha256": "da0ec480b8857600067635308423022972e994d9dffe8b0251f0b7813018e2c8",
+    "rows": 744,
+    "start": 1790812800000,
+    "end": 1793491199999
+  },
+  {
+    "archive": "BTCUSDT-1h-2026-11.zip",
+    "source": "https://data.binance.vision/data/futures/um/monthly/klines/BTCUSDT/1h/BTCUSDT-1h-2026-11.zip",
+    "sha256": "bff684195a3c84ca028e84066ed5557bdc603546058e3ae449a09dbce296a758",
+    "rows": 720,
+    "start": 1793491200000,
+    "end": 1796083199999
+  },
+  {
+    "archive": "BTCUSDT-1h-2026-12-01.zip",
+    "source": "https://data.binance.vision/data/futures/um/daily/klines/BTCUSDT/1h/BTCUSDT-1h-2026-12-01.zip",
+    "sha256": "28a2b9dacd9598a6ed243469b3a68b21c23f07a6344b267497a008a96aebe3ec",
+    "rows": 24,
+    "start": 1796083200000,
+    "end": 1796169599999
+  },
+  {
+    "archive": "GRAMUSDT-5m-2026-10.zip",
+    "source": "https://data.binance.vision/data/futures/um/monthly/klines/GRAMUSDT/5m/GRAMUSDT-5m-2026-10.zip",
+    "sha256": "849d3b78cf53460b094c591c3897e705f6b88653fa9c55bc9a3ba09e7a2a47d2",
+    "rows": 8928,
+    "start": 1790812800000,
+    "end": 1793491199999
+  },
+  {
+    "archive": "GRAMUSDT-5m-2026-11.zip",
+    "source": "https://data.binance.vision/data/futures/um/monthly/klines/GRAMUSDT/5m/GRAMUSDT-5m-2026-11.zip",
+    "sha256": "b6a526bc31599a7cc5dad2db18f6741b398d2fd94ded255b6d508f20476c11a2",
+    "rows": 8640,
+    "start": 1793491200000,
+    "end": 1796083199999
+  },
+  {
+    "archive": "GRAMUSDT-5m-2026-12-01.zip",
+    "source": "https://data.binance.vision/data/futures/um/daily/klines/GRAMUSDT/5m/GRAMUSDT-5m-2026-12-01.zip",
+    "sha256": "b65970e2e04d99fa0c7d4f2d78adb7afc513f8ffcc76bb4fc5a9fc5c7dd45d67",
+    "rows": 288,
+    "start": 1796083200000,
+    "end": 1796169599999
+  },
+  {
+    "archive": "GRAMUSDT-1h-2026-10.zip",
+    "source": "https://data.binance.vision/data/futures/um/monthly/klines/GRAMUSDT/1h/GRAMUSDT-1h-2026-10.zip",
+    "sha256": "8f9b418384648dc57af26128df8f1e83c432a61726e55c00a263c1e50be8476a",
+    "rows": 744,
+    "start": 1790812800000,
+    "end": 1793491199999
+  },
+  {
+    "archive": "GRAMUSDT-1h-2026-11.zip",
+    "source": "https://data.binance.vision/data/futures/um/monthly/klines/GRAMUSDT/1h/GRAMUSDT-1h-2026-11.zip",
+    "sha256": "3b7128a657d6ed2b58ce7b1f4b515a155a0757524407aba5aaab582e23cdf488",
+    "rows": 720,
+    "start": 1793491200000,
+    "end": 1796083199999
+  },
+  {
+    "archive": "GRAMUSDT-1h-2026-12-01.zip",
+    "source": "https://data.binance.vision/data/futures/um/daily/klines/GRAMUSDT/1h/GRAMUSDT-1h-2026-12-01.zip",
+    "sha256": "cde2b72c49ffeb6add58e99bc832ee8d5a972abb75ba83cb5bc508eba5fb7354",
+    "rows": 24,
+    "start": 1796083200000,
+    "end": 1796169599999
+  }
+]

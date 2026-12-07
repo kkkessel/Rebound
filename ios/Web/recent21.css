@@ -1,0 +1,14 @@
+#journal .recentRow { position: relative; min-width: 0; }
+.journalRest .recentRow + .recentRow { border-top: var(--hair); }
+.recentRow summary.logSummary { padding-inline-end: 48px; min-height: 48px; touch-action: pan-y pinch-zoom; }
+.recentRow.recentRevealed summary.logSummary { padding-inline-end: 87px; }
+.recentRow .recentMore, .recentRow .recentDelete {
+  position: absolute; inset-inline-end: 0; top: 2px; min-width: 44px; min-height: 44px;
+  border: 0; border-radius: 8px; padding: 0 6px; touch-action: manipulation;
+}
+.recentFirst .recentMore, .recentFirst .recentDelete { inset-inline-end: 9px; }
+.recentRow .recentMore { color: var(--accent); background: transparent; font-weight: 650; font-size: 20px; }
+.recentRevealed .recentMore { visibility: hidden; }
+.recentRow .recentDelete { background: #b4232e; color: white; font: inherit; font-weight: 600; font-size: 14px; }
+.recentRow .recentDelete[hidden] { display: none; }
+.recentRow [role=status] { margin: 4px 0; color: var(--sub); font-size: 13px; }

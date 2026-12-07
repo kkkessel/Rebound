@@ -1,0 +1,129 @@
+{
+  "libSystem.B": {
+    "install_name": "/usr/lib/libSystem.B.dylib",
+    "current_version": "1319",
+    "compatibility_version": "1",
+    "symbols": [
+      "__Block_object_assign",
+      "__Block_object_dispose",
+      "__NSConcreteStackBlock",
+      "__Unwind_Resume",
+      "___stack_chk_fail",
+      "___stack_chk_guard"
+    ]
+  },
+  "libobjc.A": {
+    "install_name": "/usr/lib/libobjc.A.dylib",
+    "current_version": "228",
+    "compatibility_version": "1",
+    "symbols": [
+      "_OBJC_METACLASS_$_NSObject",
+      "___objc_personality_v0",
+      "__objc_empty_cache",
+      "_objc_alloc",
+      "_objc_autoreleasePoolPop",
+      "_objc_autoreleasePoolPush",
+      "_objc_autoreleaseReturnValue",
+      "_objc_enumerationMutation",
+      "_objc_getProperty",
+      "_objc_msgSend",
+      "_objc_msgSendSuper2",
+      "_objc_release",
+      "_objc_retain",
+      "_objc_retainAutoreleasedReturnValue",
+      "_objc_setProperty_atomic",
+      "_objc_setProperty_atomic_copy",
+      "_objc_storeStrong",
+      "_objc_unsafeClaimAutoreleasedReturnValue"
+    ]
+  },
+  "CoreGraphics": {
+    "install_name": "/System/Library/Frameworks/CoreGraphics.framework/CoreGraphics",
+    "current_version": "1690",
+    "compatibility_version": "64",
+    "symbols": [
+      "_CGRectZero"
+    ]
+  },
+  "CoreFoundation": {
+    "install_name": "/System/Library/Frameworks/CoreFoundation.framework/CoreFoundation",
+    "current_version": "1953.1",
+    "compatibility_version": "150",
+    "symbols": [
+      "___CFConstantStringClassReference",
+      "___NSArray0__",
+      "___NSDictionary0__"
+    ]
+  },
+  "Foundation": {
+    "install_name": "/System/Library/Frameworks/Foundation.framework/Foundation",
+    "current_version": "1953.1",
+    "compatibility_version": "300",
+    "symbols": [
+      "_OBJC_CLASS_$_NSArray",
+      "_OBJC_CLASS_$_NSBundle",
+      "_OBJC_CLASS_$_NSCharacterSet",
+      "_OBJC_CLASS_$_NSDate",
+      "_OBJC_CLASS_$_NSDictionary",
+      "_OBJC_CLASS_$_NSJSONSerialization",
+      "_OBJC_CLASS_$_NSMutableArray",
+      "_OBJC_CLASS_$_NSMutableDictionary",
+      "_OBJC_CLASS_$_NSMutableString",
+      "_OBJC_CLASS_$_NSNumber",
+      "_OBJC_CLASS_$_NSOperationQueue",
+      "_OBJC_CLASS_$_NSString",
+      "_OBJC_CLASS_$_NSURL",
+      "_OBJC_CLASS_$_NSURLRequest",
+      "_OBJC_CLASS_$_NSURLSession",
+      "_OBJC_CLASS_$_NSURLSessionConfiguration",
+      "_OBJC_CLASS_$_NSUserDefaults"
+    ]
+  },
+  "UIKit": {
+    "install_name": "/System/Library/Frameworks/UIKit.framework/UIKit",
+    "current_version": "6109.1.108",
+    "compatibility_version": "1",
+    "symbols": [
+      "_OBJC_CLASS_$_UIApplication",
+      "_OBJC_CLASS_$_UIColor",
+      "_OBJC_CLASS_$_UIResponder",
+      "_OBJC_CLASS_$_UIScreen",
+      "_OBJC_CLASS_$_UIViewController",
+      "_OBJC_CLASS_$_UIWindow",
+      "_OBJC_METACLASS_$_UIResponder",
+      "_OBJC_METACLASS_$_UIViewController",
+      "_UIApplicationMain"
+    ]
+  },
+  "WebKit": {
+    "install_name": "/System/Library/Frameworks/WebKit.framework/WebKit",
+    "current_version": "614.2.9",
+    "compatibility_version": "1",
+    "symbols": [
+      "_OBJC_CLASS_$_WKWebView",
+      "_OBJC_CLASS_$_WKWebViewConfiguration",
+      "_OBJC_CLASS_$_WKWebsiteDataStore"
+    ]
+  },
+  "AudioToolbox": {
+    "install_name": "/System/Library/Frameworks/AudioToolbox.framework/AudioToolbox",
+    "current_version": "1000",
+    "compatibility_version": "1",
+    "symbols": [
+      "_AudioServicesCreateSystemSoundID",
+      "_AudioServicesPlaySystemSound"
+    ]
+  },
+  "Security": {
+    "install_name": "/System/Library/Frameworks/Security.framework/Security",
+    "current_version": "60420.40.34",
+    "compatibility_version": "1",
+    "symbols": [
+      "_SecItemDelete",
+      "_kSecAttrAccount",
+      "_kSecAttrService",
+      "_kSecClass",
+      "_kSecClassGenericPassword"
+    ]
+  }
+}

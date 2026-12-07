@@ -1,0 +1,1289 @@
+{
+  "schema": 1,
+  "source": "Binance USD-M settled 1m futures klines",
+  "intervalMs": 60000,
+  "modelRows": "120 bars before first target for feature warm-up; no target outcomes enter the detector.",
+  "scoring": "Each week uses all minute bars except the final 5, reserved for realized outcomes. Times are bar close endpoints.",
+  "label": "First non-overlapping +-4-bar reversal window. Strict extreme over 3 preceding bars, weak extreme over 3 following bars, movement >=1 lagged 20-TR ATR into the wick and close recovery >=1.25 ATR in following 4 bars. Discard two-sided extremes.",
+  "match": "One-to-one by instrument, side and signal state; pivot close through +3 closed minutes. EARLY and CONFIRMED scored separately. Fraction-valued fields are 0..1, returnPct is percent.",
+  "periods": {
+    "development": {
+      "fromUTC": "2026-11-03T00:00:00.000Z",
+      "toExclusiveUTC": "2026-11-10T00:00:00.000Z",
+      "instruments": {
+        "BTCUSDT": {
+          "baseline": {
+            "eligibleBars": 10075,
+            "referencePivots": 697,
+            "referenceSides": {
+              "LONG": 333,
+              "SHORT": 364
+            },
+            "barsInState": {
+              "WAIT": 7124,
+              "EARLY": 0,
+              "CONFIRMED": 2697,
+              "CANCELLED": 254
+            },
+            "barCoverageByState": {
+              "WAIT": 0.7070967741935484,
+              "EARLY": 0,
+              "CONFIRMED": 0.2676923076923077,
+              "CANCELLED": 0.025210918114143922
+            },
+            "eventCounts": {
+              "WAIT": 0,
+              "EARLY": 0,
+              "CONFIRMED": 789,
+              "CANCELLED": 254
+            },
+            "cancellationReasons": {
+              "level_broken": 254
+            },
+            "earlyWarningWindow": {
+              "offsetsMinutes": [
+                -3,
+                -2,
+                -1,
+                0,
+                1,
+                2,
+                3
+              ],
+              "counts": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "tp": 0,
+              "fp": 0,
+              "fn": 697,
+              "precision": null,
+              "recall": 0
+            },
+            "matches": {
+              "EARLY": {
+                "alerts": 0,
+                "tp": 0,
+                "fp": 0,
+                "fn": 697,
+                "precision": null,
+                "recall": 0,
+                "f1": 0,
+                "alertCoverage": 0,
+                "delayMinutesCounts": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "meanDelayMinutes": null,
+                "fiveMinuteFollowThrough": {
+                  "upInAlertDirection": 0,
+                  "flat": 0,
+                  "other": 0,
+                  "fractionInAlertDirection": null,
+                  "meanSignedReturnPct": null
+                }
+              },
+              "CONFIRMED": {
+                "alerts": 789,
+                "tp": 192,
+                "fp": 597,
+                "fn": 505,
+                "precision": 0.24334600760456274,
+                "recall": 0.27546628407460544,
+                "f1": 0.25841184387617766,
+                "alertCoverage": 0.07831265508684863,
+                "delayMinutesCounts": [
+                  126,
+                  56,
+                  5,
+                  5
+                ],
+                "meanDelayMinutes": 0.421875,
+                "fiveMinuteFollowThrough": {
+                  "upInAlertDirection": 409,
+                  "flat": 2,
+                  "other": 378,
+                  "fractionInAlertDirection": 0.5183776932826363,
+                  "meanSignedReturnPct": -0.002247271420003727
+                }
+              }
+            }
+          },
+          "candidate": {
+            "eligibleBars": 10075,
+            "referencePivots": 697,
+            "referenceSides": {
+              "LONG": 333,
+              "SHORT": 364
+            },
+            "barsInState": {
+              "WAIT": 6063,
+              "EARLY": 1225,
+              "CONFIRMED": 2253,
+              "CANCELLED": 534
+            },
+            "barCoverageByState": {
+              "WAIT": 0.601786600496278,
+              "EARLY": 0.12158808933002481,
+              "CONFIRMED": 0.2236228287841191,
+              "CANCELLED": 0.053002481389578165
+            },
+            "eventCounts": {
+              "WAIT": 0,
+              "EARLY": 758,
+              "CONFIRMED": 626,
+              "CANCELLED": 534
+            },
+            "cancellationReasons": {
+              "level_broken": 463,
+              "setup_expired": 71
+            },
+            "earlyWarningWindow": {
+              "offsetsMinutes": [
+                -3,
+                -2,
+                -1,
+                0,
+                1,
+                2,
+                3
+              ],
+              "counts": [
+                50,
+                42,
+                75,
+                75,
+                14,
+                1,
+                0
+              ],
+              "tp": 257,
+              "fp": 501,
+              "fn": 440,
+              "precision": 0.3390501319261214,
+              "recall": 0.36872309899569583
+            },
+            "matches": {
+              "EARLY": {
+                "alerts": 758,
+                "tp": 92,
+                "fp": 666,
+                "fn": 605,
+                "precision": 0.12137203166226913,
+                "recall": 0.13199426111908177,
+                "f1": 0.12646048109965635,
+                "alertCoverage": 0.07523573200992556,
+                "delayMinutesCounts": [
+                  75,
+                  14,
+                  1,
+                  2
+                ],
+                "meanDelayMinutes": 0.2391304347826087,
+                "fiveMinuteFollowThrough": {
+                  "upInAlertDirection": 396,
+                  "flat": 3,
+                  "other": 359,
+                  "fractionInAlertDirection": 0.5224274406332454,
+                  "meanSignedReturnPct": -0.006386214580463017
+                }
+              },
+              "CONFIRMED": {
+                "alerts": 626,
+                "tp": 219,
+                "fp": 407,
+                "fn": 478,
+                "precision": 0.3498402555910543,
+                "recall": 0.31420373027259685,
+                "f1": 0.3310657596371882,
+                "alertCoverage": 0.06213399503722084,
+                "delayMinutesCounts": [
+                  80,
+                  100,
+                  28,
+                  11
+                ],
+                "meanDelayMinutes": 0.863013698630137,
+                "fiveMinuteFollowThrough": {
+                  "upInAlertDirection": 318,
+                  "flat": 3,
+                  "other": 305,
+                  "fractionInAlertDirection": 0.5079872204472844,
+                  "meanSignedReturnPct": -0.005081819512863835
+                }
+              }
+            }
+          }
+        },
+        "GRAMUSDT": {
+          "baseline": {
+            "eligibleBars": 10075,
+            "referencePivots": 592,
+            "referenceSides": {
+              "LONG": 301,
+              "SHORT": 291
+            },
+            "barsInState": {
+              "WAIT": 5730,
+              "EARLY": 0,
+              "CONFIRMED": 4066,
+              "CANCELLED": 279
+            },
+            "barCoverageByState": {
+              "WAIT": 0.5687344913151364,
+              "EARLY": 0,
+              "CONFIRMED": 0.40357320099255584,
+              "CANCELLED": 0.027692307692307693
+            },
+            "eventCounts": {
+              "WAIT": 0,
+              "EARLY": 0,
+              "CONFIRMED": 1122,
+              "CANCELLED": 279
+            },
+            "cancellationReasons": {
+              "level_broken": 279
+            },
+            "earlyWarningWindow": {
+              "offsetsMinutes": [
+                -3,
+                -2,
+                -1,
+                0,
+                1,
+                2,
+                3
+              ],
+              "counts": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "tp": 0,
+              "fp": 0,
+              "fn": 592,
+              "precision": null,
+              "recall": 0
+            },
+            "matches": {
+              "EARLY": {
+                "alerts": 0,
+                "tp": 0,
+                "fp": 0,
+                "fn": 592,
+                "precision": null,
+                "recall": 0,
+                "f1": 0,
+                "alertCoverage": 0,
+                "delayMinutesCounts": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "meanDelayMinutes": null,
+                "fiveMinuteFollowThrough": {
+                  "upInAlertDirection": 0,
+                  "flat": 0,
+                  "other": 0,
+                  "fractionInAlertDirection": null,
+                  "meanSignedReturnPct": null
+                }
+              },
+              "CONFIRMED": {
+                "alerts": 1122,
+                "tp": 195,
+                "fp": 927,
+                "fn": 397,
+                "precision": 0.17379679144385027,
+                "recall": 0.3293918918918919,
+                "f1": 0.22753792298716452,
+                "alertCoverage": 0.11136476426799008,
+                "delayMinutesCounts": [
+                  80,
+                  78,
+                  16,
+                  21
+                ],
+                "meanDelayMinutes": 0.8871794871794871,
+                "fiveMinuteFollowThrough": {
+                  "upInAlertDirection": 374,
+                  "flat": 233,
+                  "other": 515,
+                  "fractionInAlertDirection": 0.3333333333333333,
+                  "meanSignedReturnPct": -0.02280947228374876
+                }
+              }
+            }
+          },
+          "candidate": {
+            "eligibleBars": 10075,
+            "referencePivots": 592,
+            "referenceSides": {
+              "LONG": 301,
+              "SHORT": 291
+            },
+            "barsInState": {
+              "WAIT": 5313,
+              "EARLY": 1325,
+              "CONFIRMED": 2935,
+              "CANCELLED": 502
+            },
+            "barCoverageByState": {
+              "WAIT": 0.5273449131513648,
+              "EARLY": 0.1315136476426799,
+              "CONFIRMED": 0.2913151364764268,
+              "CANCELLED": 0.04982630272952854
+            },
+            "eventCounts": {
+              "WAIT": 0,
+              "EARLY": 758,
+              "CONFIRMED": 838,
+              "CANCELLED": 502
+            },
+            "cancellationReasons": {
+              "level_broken": 395,
+              "setup_expired": 107
+            },
+            "earlyWarningWindow": {
+              "offsetsMinutes": [
+                -3,
+                -2,
+                -1,
+                0,
+                1,
+                2,
+                3
+              ],
+              "counts": [
+                27,
+                35,
+                48,
+                71,
+                17,
+                6,
+                10
+              ],
+              "tp": 214,
+              "fp": 544,
+              "fn": 378,
+              "precision": 0.28232189973614774,
+              "recall": 0.3614864864864865
+            },
+            "matches": {
+              "EARLY": {
+                "alerts": 758,
+                "tp": 107,
+                "fp": 651,
+                "fn": 485,
+                "precision": 0.14116094986807387,
+                "recall": 0.18074324324324326,
+                "f1": 0.15851851851851853,
+                "alertCoverage": 0.07523573200992556,
+                "delayMinutesCounts": [
+                  71,
+                  17,
+                  6,
+                  13
+                ],
+                "meanDelayMinutes": 0.6355140186915887,
+                "fiveMinuteFollowThrough": {
+                  "upInAlertDirection": 363,
+                  "flat": 157,
+                  "other": 238,
+                  "fractionInAlertDirection": 0.4788918205804749,
+                  "meanSignedReturnPct": 0.030387532453428862
+                }
+              },
+              "CONFIRMED": {
+                "alerts": 838,
+                "tp": 212,
+                "fp": 626,
+                "fn": 380,
+                "precision": 0.2529832935560859,
+                "recall": 0.3581081081081081,
+                "f1": 0.2965034965034965,
+                "alertCoverage": 0.08317617866004963,
+                "delayMinutesCounts": [
+                  81,
+                  78,
+                  32,
+                  21
+                ],
+                "meanDelayMinutes": 0.9669811320754716,
+                "fiveMinuteFollowThrough": {
+                  "upInAlertDirection": 244,
+                  "flat": 190,
+                  "other": 404,
+                  "fractionInAlertDirection": 0.2911694510739857,
+                  "meanSignedReturnPct": -0.03828693238606389
+                }
+              }
+            }
+          }
+        }
+      },
+      "pooled": {
+        "baseline": {
+          "eligibleBars": 20150,
+          "referencePivots": 1289,
+          "referenceSides": {
+            "LONG": 634,
+            "SHORT": 655
+          },
+          "barsInState": {
+            "WAIT": 12854,
+            "EARLY": 0,
+            "CONFIRMED": 6763,
+            "CANCELLED": 533
+          },
+          "barCoverageByState": {
+            "WAIT": 0.6379156327543424,
+            "EARLY": 0,
+            "CONFIRMED": 0.3356327543424318,
+            "CANCELLED": 0.026451612903225806
+          },
+          "eventCounts": {
+            "WAIT": 0,
+            "EARLY": 0,
+            "CONFIRMED": 1911,
+            "CANCELLED": 533
+          },
+          "cancellationReasons": {
+            "level_broken": 533
+          },
+          "earlyWarningWindow": {
+            "offsetsMinutes": [
+              -3,
+              -2,
+              -1,
+              0,
+              1,
+              2,
+              3
+            ],
+            "counts": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "tp": 0,
+            "fp": 0,
+            "fn": 1289,
+            "precision": null,
+            "recall": 0
+          },
+          "matches": {
+            "EARLY": {
+              "alerts": 0,
+              "tp": 0,
+              "fp": 0,
+              "fn": 1289,
+              "precision": null,
+              "recall": 0,
+              "f1": 0,
+              "alertCoverage": 0,
+              "delayMinutesCounts": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "meanDelayMinutes": null,
+              "fiveMinuteFollowThrough": {
+                "upInAlertDirection": 0,
+                "flat": 0,
+                "other": 0,
+                "fractionInAlertDirection": null,
+                "meanSignedReturnPct": null
+              }
+            },
+            "CONFIRMED": {
+              "alerts": 1911,
+              "tp": 387,
+              "fp": 1524,
+              "fn": 902,
+              "precision": 0.20251177394034536,
+              "recall": 0.30023273855702093,
+              "f1": 0.241875,
+              "alertCoverage": 0.09483870967741935,
+              "delayMinutesCounts": [
+                206,
+                134,
+                21,
+                26
+              ],
+              "meanDelayMinutes": 0.6563307493540051,
+              "fiveMinuteFollowThrough": {
+                "upInAlertDirection": 783,
+                "flat": 235,
+                "other": 893,
+                "fractionInAlertDirection": 0.4097331240188383,
+                "meanSignedReturnPct": -0.014319897986786526
+              }
+            }
+          }
+        },
+        "candidate": {
+          "eligibleBars": 20150,
+          "referencePivots": 1289,
+          "referenceSides": {
+            "LONG": 634,
+            "SHORT": 655
+          },
+          "barsInState": {
+            "WAIT": 11376,
+            "EARLY": 2550,
+            "CONFIRMED": 5188,
+            "CANCELLED": 1036
+          },
+          "barCoverageByState": {
+            "WAIT": 0.5645657568238214,
+            "EARLY": 0.12655086848635236,
+            "CONFIRMED": 0.25746898263027296,
+            "CANCELLED": 0.05141439205955335
+          },
+          "eventCounts": {
+            "WAIT": 0,
+            "EARLY": 1516,
+            "CONFIRMED": 1464,
+            "CANCELLED": 1036
+          },
+          "cancellationReasons": {
+            "level_broken": 858,
+            "setup_expired": 178
+          },
+          "earlyWarningWindow": {
+            "offsetsMinutes": [
+              -3,
+              -2,
+              -1,
+              0,
+              1,
+              2,
+              3
+            ],
+            "counts": [
+              77,
+              77,
+              123,
+              146,
+              31,
+              7,
+              10
+            ],
+            "tp": 471,
+            "fp": 1045,
+            "fn": 818,
+            "precision": 0.3106860158311346,
+            "recall": 0.365399534522886
+          },
+          "matches": {
+            "EARLY": {
+              "alerts": 1516,
+              "tp": 199,
+              "fp": 1317,
+              "fn": 1090,
+              "precision": 0.1312664907651715,
+              "recall": 0.15438324282389448,
+              "f1": 0.14188948306595364,
+              "alertCoverage": 0.07523573200992556,
+              "delayMinutesCounts": [
+                146,
+                31,
+                7,
+                15
+              ],
+              "meanDelayMinutes": 0.45226130653266333,
+              "fiveMinuteFollowThrough": {
+                "upInAlertDirection": 759,
+                "flat": 160,
+                "other": 597,
+                "fractionInAlertDirection": 0.5006596306068601,
+                "meanSignedReturnPct": 0.012000658936482923
+              }
+            },
+            "CONFIRMED": {
+              "alerts": 1464,
+              "tp": 431,
+              "fp": 1033,
+              "fn": 858,
+              "precision": 0.29439890710382516,
+              "recall": 0.3343677269200931,
+              "f1": 0.31311296767163094,
+              "alertCoverage": 0.07265508684863524,
+              "delayMinutesCounts": [
+                161,
+                178,
+                60,
+                32
+              ],
+              "meanDelayMinutes": 0.91415313225058,
+              "fiveMinuteFollowThrough": {
+                "upInAlertDirection": 562,
+                "flat": 193,
+                "other": 709,
+                "fractionInAlertDirection": 0.383879781420765,
+                "meanSignedReturnPct": -0.02408857128044693
+              }
+            }
+          }
+        }
+      }
+    },
+    "holdout": {
+      "fromUTC": "2026-11-10T00:00:00.000Z",
+      "toExclusiveUTC": "2026-11-17T00:00:00.000Z",
+      "instruments": {
+        "BTCUSDT": {
+          "baseline": {
+            "eligibleBars": 10075,
+            "referencePivots": 701,
+            "referenceSides": {
+              "LONG": 349,
+              "SHORT": 352
+            },
+            "barsInState": {
+              "WAIT": 6972,
+              "EARLY": 0,
+              "CONFIRMED": 2821,
+              "CANCELLED": 282
+            },
+            "barCoverageByState": {
+              "WAIT": 0.6920099255583126,
+              "EARLY": 0,
+              "CONFIRMED": 0.28,
+              "CANCELLED": 0.027990074441687347
+            },
+            "eventCounts": {
+              "WAIT": 0,
+              "EARLY": 0,
+              "CONFIRMED": 828,
+              "CANCELLED": 282
+            },
+            "cancellationReasons": {
+              "level_broken": 282
+            },
+            "earlyWarningWindow": {
+              "offsetsMinutes": [
+                -3,
+                -2,
+                -1,
+                0,
+                1,
+                2,
+                3
+              ],
+              "counts": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "tp": 0,
+              "fp": 0,
+              "fn": 701,
+              "precision": null,
+              "recall": 0
+            },
+            "matches": {
+              "EARLY": {
+                "alerts": 0,
+                "tp": 0,
+                "fp": 0,
+                "fn": 701,
+                "precision": null,
+                "recall": 0,
+                "f1": 0,
+                "alertCoverage": 0,
+                "delayMinutesCounts": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "meanDelayMinutes": null,
+                "fiveMinuteFollowThrough": {
+                  "upInAlertDirection": 0,
+                  "flat": 0,
+                  "other": 0,
+                  "fractionInAlertDirection": null,
+                  "meanSignedReturnPct": null
+                }
+              },
+              "CONFIRMED": {
+                "alerts": 828,
+                "tp": 187,
+                "fp": 641,
+                "fn": 514,
+                "precision": 0.22584541062801933,
+                "recall": 0.26676176890156916,
+                "f1": 0.2446043165467626,
+                "alertCoverage": 0.08218362282878412,
+                "delayMinutesCounts": [
+                  169,
+                  18,
+                  0,
+                  0
+                ],
+                "meanDelayMinutes": 0.0962566844919786,
+                "fiveMinuteFollowThrough": {
+                  "upInAlertDirection": 432,
+                  "flat": 0,
+                  "other": 396,
+                  "fractionInAlertDirection": 0.5217391304347826,
+                  "meanSignedReturnPct": 0.003676393679303987
+                }
+              }
+            }
+          },
+          "candidate": {
+            "eligibleBars": 10075,
+            "referencePivots": 701,
+            "referenceSides": {
+              "LONG": 349,
+              "SHORT": 352
+            },
+            "barsInState": {
+              "WAIT": 5815,
+              "EARLY": 1275,
+              "CONFIRMED": 2463,
+              "CANCELLED": 522
+            },
+            "barCoverageByState": {
+              "WAIT": 0.5771712158808933,
+              "EARLY": 0.12655086848635236,
+              "CONFIRMED": 0.2444665012406948,
+              "CANCELLED": 0.05181141439205955
+            },
+            "eventCounts": {
+              "WAIT": 0,
+              "EARLY": 767,
+              "CONFIRMED": 683,
+              "CANCELLED": 522
+            },
+            "cancellationReasons": {
+              "level_broken": 462,
+              "setup_expired": 60
+            },
+            "earlyWarningWindow": {
+              "offsetsMinutes": [
+                -3,
+                -2,
+                -1,
+                0,
+                1,
+                2,
+                3
+              ],
+              "counts": [
+                49,
+                53,
+                67,
+                69,
+                5,
+                1,
+                0
+              ],
+              "tp": 244,
+              "fp": 523,
+              "fn": 457,
+              "precision": 0.318122555410691,
+              "recall": 0.34807417974322397
+            },
+            "matches": {
+              "EARLY": {
+                "alerts": 767,
+                "tp": 77,
+                "fp": 690,
+                "fn": 624,
+                "precision": 0.10039113428943937,
+                "recall": 0.10984308131241084,
+                "f1": 0.10490463215258855,
+                "alertCoverage": 0.07612903225806451,
+                "delayMinutesCounts": [
+                  69,
+                  5,
+                  1,
+                  2
+                ],
+                "meanDelayMinutes": 0.16883116883116883,
+                "fiveMinuteFollowThrough": {
+                  "upInAlertDirection": 409,
+                  "flat": 0,
+                  "other": 358,
+                  "fractionInAlertDirection": 0.5332464146023468,
+                  "meanSignedReturnPct": 0.00233420078787032
+                }
+              },
+              "CONFIRMED": {
+                "alerts": 683,
+                "tp": 219,
+                "fp": 464,
+                "fn": 482,
+                "precision": 0.3206442166910688,
+                "recall": 0.3124108416547789,
+                "f1": 0.31647398843930635,
+                "alertCoverage": 0.06779156327543424,
+                "delayMinutesCounts": [
+                  104,
+                  81,
+                  25,
+                  9
+                ],
+                "meanDelayMinutes": 0.7214611872146118,
+                "fiveMinuteFollowThrough": {
+                  "upInAlertDirection": 334,
+                  "flat": 0,
+                  "other": 349,
+                  "fractionInAlertDirection": 0.4890190336749634,
+                  "meanSignedReturnPct": -0.003930258306511396
+                }
+              }
+            }
+          }
+        },
+        "GRAMUSDT": {
+          "baseline": {
+            "eligibleBars": 10075,
+            "referencePivots": 626,
+            "referenceSides": {
+              "LONG": 306,
+              "SHORT": 320
+            },
+            "barsInState": {
+              "WAIT": 5953,
+              "EARLY": 0,
+              "CONFIRMED": 3860,
+              "CANCELLED": 262
+            },
+            "barCoverageByState": {
+              "WAIT": 0.5908684863523573,
+              "EARLY": 0,
+              "CONFIRMED": 0.38312655086848635,
+              "CANCELLED": 0.02600496277915633
+            },
+            "eventCounts": {
+              "WAIT": 0,
+              "EARLY": 0,
+              "CONFIRMED": 1069,
+              "CANCELLED": 262
+            },
+            "cancellationReasons": {
+              "level_broken": 262
+            },
+            "earlyWarningWindow": {
+              "offsetsMinutes": [
+                -3,
+                -2,
+                -1,
+                0,
+                1,
+                2,
+                3
+              ],
+              "counts": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "tp": 0,
+              "fp": 0,
+              "fn": 626,
+              "precision": null,
+              "recall": 0
+            },
+            "matches": {
+              "EARLY": {
+                "alerts": 0,
+                "tp": 0,
+                "fp": 0,
+                "fn": 626,
+                "precision": null,
+                "recall": 0,
+                "f1": 0,
+                "alertCoverage": 0,
+                "delayMinutesCounts": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "meanDelayMinutes": null,
+                "fiveMinuteFollowThrough": {
+                  "upInAlertDirection": 0,
+                  "flat": 0,
+                  "other": 0,
+                  "fractionInAlertDirection": null,
+                  "meanSignedReturnPct": null
+                }
+              },
+              "CONFIRMED": {
+                "alerts": 1069,
+                "tp": 233,
+                "fp": 836,
+                "fn": 393,
+                "precision": 0.21796071094480823,
+                "recall": 0.3722044728434505,
+                "f1": 0.27492625368731566,
+                "alertCoverage": 0.10610421836228288,
+                "delayMinutesCounts": [
+                  121,
+                  74,
+                  22,
+                  16
+                ],
+                "meanDelayMinutes": 0.7124463519313304,
+                "fiveMinuteFollowThrough": {
+                  "upInAlertDirection": 427,
+                  "flat": 163,
+                  "other": 479,
+                  "fractionInAlertDirection": 0.39943872778297473,
+                  "meanSignedReturnPct": -0.027651432397897927
+                }
+              }
+            }
+          },
+          "candidate": {
+            "eligibleBars": 10075,
+            "referencePivots": 626,
+            "referenceSides": {
+              "LONG": 306,
+              "SHORT": 320
+            },
+            "barsInState": {
+              "WAIT": 5368,
+              "EARLY": 1467,
+              "CONFIRMED": 2699,
+              "CANCELLED": 541
+            },
+            "barCoverageByState": {
+              "WAIT": 0.532803970223325,
+              "EARLY": 0.14560794044665012,
+              "CONFIRMED": 0.2678908188585608,
+              "CANCELLED": 0.05369727047146402
+            },
+            "eventCounts": {
+              "WAIT": 0,
+              "EARLY": 825,
+              "CONFIRMED": 750,
+              "CANCELLED": 541
+            },
+            "cancellationReasons": {
+              "level_broken": 429,
+              "setup_expired": 112
+            },
+            "earlyWarningWindow": {
+              "offsetsMinutes": [
+                -3,
+                -2,
+                -1,
+                0,
+                1,
+                2,
+                3
+              ],
+              "counts": [
+                45,
+                47,
+                51,
+                92,
+                9,
+                5,
+                7
+              ],
+              "tp": 256,
+              "fp": 569,
+              "fn": 370,
+              "precision": 0.3103030303030303,
+              "recall": 0.40894568690095845
+            },
+            "matches": {
+              "EARLY": {
+                "alerts": 825,
+                "tp": 113,
+                "fp": 712,
+                "fn": 513,
+                "precision": 0.13696969696969696,
+                "recall": 0.1805111821086262,
+                "f1": 0.15575465196416263,
+                "alertCoverage": 0.08188585607940446,
+                "delayMinutesCounts": [
+                  92,
+                  9,
+                  5,
+                  7
+                ],
+                "meanDelayMinutes": 0.35398230088495575,
+                "fiveMinuteFollowThrough": {
+                  "upInAlertDirection": 355,
+                  "flat": 127,
+                  "other": 343,
+                  "fractionInAlertDirection": 0.4303030303030303,
+                  "meanSignedReturnPct": -0.006383008103863641
+                }
+              },
+              "CONFIRMED": {
+                "alerts": 750,
+                "tp": 227,
+                "fp": 523,
+                "fn": 399,
+                "precision": 0.30266666666666664,
+                "recall": 0.36261980830670926,
+                "f1": 0.32994186046511625,
+                "alertCoverage": 0.07444168734491315,
+                "delayMinutesCounts": [
+                  92,
+                  81,
+                  34,
+                  20
+                ],
+                "meanDelayMinutes": 0.920704845814978,
+                "fiveMinuteFollowThrough": {
+                  "upInAlertDirection": 294,
+                  "flat": 101,
+                  "other": 355,
+                  "fractionInAlertDirection": 0.392,
+                  "meanSignedReturnPct": -0.0273038599280585
+                }
+              }
+            }
+          }
+        }
+      },
+      "pooled": {
+        "baseline": {
+          "eligibleBars": 20150,
+          "referencePivots": 1327,
+          "referenceSides": {
+            "LONG": 655,
+            "SHORT": 672
+          },
+          "barsInState": {
+            "WAIT": 12925,
+            "EARLY": 0,
+            "CONFIRMED": 6681,
+            "CANCELLED": 544
+          },
+          "barCoverageByState": {
+            "WAIT": 0.641439205955335,
+            "EARLY": 0,
+            "CONFIRMED": 0.3315632754342432,
+            "CANCELLED": 0.026997518610421836
+          },
+          "eventCounts": {
+            "WAIT": 0,
+            "EARLY": 0,
+            "CONFIRMED": 1897,
+            "CANCELLED": 544
+          },
+          "cancellationReasons": {
+            "level_broken": 544
+          },
+          "earlyWarningWindow": {
+            "offsetsMinutes": [
+              -3,
+              -2,
+              -1,
+              0,
+              1,
+              2,
+              3
+            ],
+            "counts": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "tp": 0,
+            "fp": 0,
+            "fn": 1327,
+            "precision": null,
+            "recall": 0
+          },
+          "matches": {
+            "EARLY": {
+              "alerts": 0,
+              "tp": 0,
+              "fp": 0,
+              "fn": 1327,
+              "precision": null,
+              "recall": 0,
+              "f1": 0,
+              "alertCoverage": 0,
+              "delayMinutesCounts": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "meanDelayMinutes": null,
+              "fiveMinuteFollowThrough": {
+                "upInAlertDirection": 0,
+                "flat": 0,
+                "other": 0,
+                "fractionInAlertDirection": null,
+                "meanSignedReturnPct": null
+              }
+            },
+            "CONFIRMED": {
+              "alerts": 1897,
+              "tp": 420,
+              "fp": 1477,
+              "fn": 907,
+              "precision": 0.22140221402214022,
+              "recall": 0.3165033911077619,
+              "f1": 0.26054590570719605,
+              "alertCoverage": 0.0941439205955335,
+              "delayMinutesCounts": [
+                290,
+                92,
+                22,
+                16
+              ],
+              "meanDelayMinutes": 0.4380952380952381,
+              "fiveMinuteFollowThrough": {
+                "upInAlertDirection": 859,
+                "flat": 163,
+                "other": 875,
+                "fractionInAlertDirection": 0.4528202424881392,
+                "meanSignedReturnPct": -0.013977505148597356
+              }
+            }
+          }
+        },
+        "candidate": {
+          "eligibleBars": 20150,
+          "referencePivots": 1327,
+          "referenceSides": {
+            "LONG": 655,
+            "SHORT": 672
+          },
+          "barsInState": {
+            "WAIT": 11183,
+            "EARLY": 2742,
+            "CONFIRMED": 5162,
+            "CANCELLED": 1063
+          },
+          "barCoverageByState": {
+            "WAIT": 0.5549875930521092,
+            "EARLY": 0.13607940446650124,
+            "CONFIRMED": 0.2561786600496278,
+            "CANCELLED": 0.05275434243176179
+          },
+          "eventCounts": {
+            "WAIT": 0,
+            "EARLY": 1592,
+            "CONFIRMED": 1433,
+            "CANCELLED": 1063
+          },
+          "cancellationReasons": {
+            "level_broken": 891,
+            "setup_expired": 172
+          },
+          "earlyWarningWindow": {
+            "offsetsMinutes": [
+              -3,
+              -2,
+              -1,
+              0,
+              1,
+              2,
+              3
+            ],
+            "counts": [
+              94,
+              100,
+              118,
+              161,
+              14,
+              6,
+              7
+            ],
+            "tp": 500,
+            "fp": 1092,
+            "fn": 827,
+            "precision": 0.314070351758794,
+            "recall": 0.37678975131876413
+          },
+          "matches": {
+            "EARLY": {
+              "alerts": 1592,
+              "tp": 190,
+              "fp": 1402,
+              "fn": 1137,
+              "precision": 0.11934673366834171,
+              "recall": 0.14318010550113036,
+              "f1": 0.13018156903048989,
+              "alertCoverage": 0.0790074441687345,
+              "delayMinutesCounts": [
+                161,
+                14,
+                6,
+                9
+              ],
+              "meanDelayMinutes": 0.2789473684210526,
+              "fiveMinuteFollowThrough": {
+                "upInAlertDirection": 764,
+                "flat": 127,
+                "other": 701,
+                "fractionInAlertDirection": 0.4798994974874372,
+                "meanSignedReturnPct": -0.002183197036049603
+              }
+            },
+            "CONFIRMED": {
+              "alerts": 1433,
+              "tp": 446,
+              "fp": 987,
+              "fn": 881,
+              "precision": 0.31123517096999304,
+              "recall": 0.3360964581763376,
+              "f1": 0.32318840579710145,
+              "alertCoverage": 0.0711166253101737,
+              "delayMinutesCounts": [
+                196,
+                162,
+                59,
+                29
+              ],
+              "meanDelayMinutes": 0.8228699551569507,
+              "fiveMinuteFollowThrough": {
+                "upInAlertDirection": 628,
+                "flat": 101,
+                "other": 704,
+                "fractionInAlertDirection": 0.43824145150034893,
+                "meanSignedReturnPct": -0.016163476182408345
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

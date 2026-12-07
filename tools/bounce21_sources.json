@@ -1,0 +1,212 @@
+{
+  "aggTrades": [
+    {
+      "file": "BTCUSDT-aggTrades-2026-11-03.zip",
+      "url": "https://data.binance.vision/data/futures/um/daily/aggTrades/BTCUSDT/BTCUSDT-aggTrades-2026-11-03.zip",
+      "sha256": "ba89135ceb6602b6e0e1e936f63f2b1d651d8ae461f7c6f0f2b7e37a08b0849a",
+      "bytes": 11978380,
+      "csv_sha256": "105c1799666da1c15b04537c347bb5f73c94a49263ca868e533277279352135c"
+    },
+    {
+      "file": "BTCUSDT-aggTrades-2026-11-04.zip",
+      "url": "https://data.binance.vision/data/futures/um/daily/aggTrades/BTCUSDT/BTCUSDT-aggTrades-2026-11-04.zip",
+      "sha256": "d169e7da1aaefcd896f0a7b4ad011cb4ceb3ed12ef861d85f029cf201b78b647",
+      "bytes": 23725557,
+      "csv_sha256": "91fcabf0b85af45d98f00cb9954f9f4bd71b7f83fdb20fd324a6474d40288053"
+    },
+    {
+      "file": "BTCUSDT-aggTrades-2026-11-05.zip",
+      "url": "https://data.binance.vision/data/futures/um/daily/aggTrades/BTCUSDT/BTCUSDT-aggTrades-2026-11-05.zip",
+      "sha256": "7c6e92409caf4684d7e3db1810978e7729bac28d3023d90ca38b5549a2f99cdc",
+      "bytes": 25370040,
+      "csv_sha256": "f032b68972727bdfaf14fcc1a019c973b3326081bd923d5d56710f57e4b90008"
+    },
+    {
+      "file": "BTCUSDT-aggTrades-2026-11-06.zip",
+      "url": "https://data.binance.vision/data/futures/um/daily/aggTrades/BTCUSDT/BTCUSDT-aggTrades-2026-11-06.zip",
+      "sha256": "3a78c7ad9f517620671b37fda0278eaa089b7e3bba38f74d0ee005aadd613c51",
+      "bytes": 17650004,
+      "csv_sha256": "4c113e279f6e25210efcdb00b0bbaf1c05eac46b6699f0ce9e84fe21004894c2"
+    },
+    {
+      "file": "BTCUSDT-aggTrades-2026-11-07.zip",
+      "url": "https://data.binance.vision/data/futures/um/daily/aggTrades/BTCUSDT/BTCUSDT-aggTrades-2026-11-07.zip",
+      "sha256": "ca94bdf9b4cdf47fb1348bf14f98a535eb287885d94cd6ddc260ed950024fffb",
+      "bytes": 3634720,
+      "csv_sha256": "ddc3c50bf879bc83533a4c27c94d957212e0522e810aaaf0a1e71e4a43ca66e4"
+    },
+    {
+      "file": "BTCUSDT-aggTrades-2026-11-08.zip",
+      "url": "https://data.binance.vision/data/futures/um/daily/aggTrades/BTCUSDT/BTCUSDT-aggTrades-2026-11-08.zip",
+      "sha256": "7ff8eef71615798ada1da523145a24f65b5a94b7d28a94c20b1708bddec4feb7",
+      "bytes": 8947585,
+      "csv_sha256": "a5b63dd9e8451a60544e8a52d3d369cd23ca6c02ce344111a95064a40c5b2c39"
+    },
+    {
+      "file": "BTCUSDT-aggTrades-2026-11-09.zip",
+      "url": "https://data.binance.vision/data/futures/um/daily/aggTrades/BTCUSDT/BTCUSDT-aggTrades-2026-11-09.zip",
+      "sha256": "f1204ebfee1577fd89c9cc37fe55653bf7f1391f9456beb4a2febbedd512ee54",
+      "bytes": 18773137,
+      "csv_sha256": "20a4367eebb767cdf3c378e0ddd8e4c76b89fffc28599192b0a771edb61d79ad"
+    },
+    {
+      "file": "BTCUSDT-aggTrades-2026-11-10.zip",
+      "url": "https://data.binance.vision/data/futures/um/daily/aggTrades/BTCUSDT/BTCUSDT-aggTrades-2026-11-10.zip",
+      "sha256": "0cd3dd23bc30435da1b98da88321096569debd4fe545c4313bd3a7766425b380",
+      "bytes": 18452773,
+      "csv_sha256": "fe08c2883134e496e8ca4d6a5f1dafb74d2b347dd6d9b4b2729c4581aa4481f6"
+    },
+    {
+      "file": "BTCUSDT-aggTrades-2026-11-11.zip",
+      "url": "https://data.binance.vision/data/futures/um/daily/aggTrades/BTCUSDT/BTCUSDT-aggTrades-2026-11-11.zip",
+      "sha256": "9cdece2417cba6f9a4758a29c4cbae38c1b071aa2bd6c976020af0307d5045bc",
+      "bytes": 14793235,
+      "csv_sha256": "1ef743826c10c5de113921b7f10854282ed539df144725152f8c30dcc4986611"
+    },
+    {
+      "file": "BTCUSDT-aggTrades-2026-11-12.zip",
+      "url": "https://data.binance.vision/data/futures/um/daily/aggTrades/BTCUSDT/BTCUSDT-aggTrades-2026-11-12.zip",
+      "sha256": "43dd76fe202e0654eb1077e8fb904a1e98d7bc5ec2d4d0e1872ff3ae3e190584",
+      "bytes": 17736052,
+      "csv_sha256": "4ee31a545e82132889965a630ea5dca57612e220303fcdeaa456eb99514dcdc6"
+    },
+    {
+      "file": "BTCUSDT-aggTrades-2026-11-13.zip",
+      "url": "https://data.binance.vision/data/futures/um/daily/aggTrades/BTCUSDT/BTCUSDT-aggTrades-2026-11-13.zip",
+      "sha256": "014f19bac333de566f39d3d5d941d77a1836fa9053f3f35808b7e1ebb3176881",
+      "bytes": 30492319,
+      "csv_sha256": "50087c624f97411c35541922be0a15b90262f90e559b12f39e705ebf82e45f47"
+    },
+    {
+      "file": "BTCUSDT-aggTrades-2026-11-14.zip",
+      "url": "https://data.binance.vision/data/futures/um/daily/aggTrades/BTCUSDT/BTCUSDT-aggTrades-2026-11-14.zip",
+      "sha256": "8aa58bf77f0d92a0ff8ee8548ad5534822c6e05894fc23d171eb8dca485a9dac",
+      "bytes": 35495378,
+      "csv_sha256": "1ffb1ae0ac367364579059222d749fe3d8731dd048adc38bf5167c6f9ad30442"
+    },
+    {
+      "file": "BTCUSDT-aggTrades-2026-11-15.zip",
+      "url": "https://data.binance.vision/data/futures/um/daily/aggTrades/BTCUSDT/BTCUSDT-aggTrades-2026-11-15.zip",
+      "sha256": "19da1b5824d2162cf1db5ddac8ed12e5f45a665c222d923110b26aa2be549bf2",
+      "bytes": 33441439,
+      "csv_sha256": "1973d70dfb5ed3c0682b8adb0466b8058e0417835abc33c05c3e9100c334b050"
+    },
+    {
+      "file": "BTCUSDT-aggTrades-2026-11-16.zip",
+      "url": "https://data.binance.vision/data/futures/um/daily/aggTrades/BTCUSDT/BTCUSDT-aggTrades-2026-11-16.zip",
+      "sha256": "fc892db42c2edc351a340f36657e5610446162151be509dd065ffeb6d7080ad5",
+      "bytes": 23117356,
+      "csv_sha256": "3eda815bd7df0d7d9be4270dd7087a510d1d34eb3fd0a6905f0517614810c570"
+    },
+    {
+      "file": "GRAMUSDT-aggTrades-2026-11-03.zip",
+      "url": "https://data.binance.vision/data/futures/um/daily/aggTrades/GRAMUSDT/GRAMUSDT-aggTrades-2026-11-03.zip",
+      "sha256": "543d9cdfc455c083027a9e6e93be396e75cb5c9a59ba9f3f1859551660cc67e9",
+      "bytes": 260115,
+      "csv_sha256": "7e655bc85597fd34e6ec568d3c86f412686e134b47831e2169e1625a4ccb4223"
+    },
+    {
+      "file": "GRAMUSDT-aggTrades-2026-11-04.zip",
+      "url": "https://data.binance.vision/data/futures/um/daily/aggTrades/GRAMUSDT/GRAMUSDT-aggTrades-2026-11-04.zip",
+      "sha256": "106e0eaea6ef450b25c468eeaf810fa2df113cf39f7a296aaacbf391619d6719",
+      "bytes": 300635,
+      "csv_sha256": "fb699bd99987ea9f4002edfa5e7bd41800dc2da9e6c6744767da24b080c3b09d"
+    },
+    {
+      "file": "GRAMUSDT-aggTrades-2026-11-05.zip",
+      "url": "https://data.binance.vision/data/futures/um/daily/aggTrades/GRAMUSDT/GRAMUSDT-aggTrades-2026-11-05.zip",
+      "sha256": "abfb071494de99fa9836f8ba70714206f31b9d82e5ba3191852c68f523a21ca3",
+      "bytes": 402859,
+      "csv_sha256": "d05bec06a5e587652d14355694349735613fd341d6bdb5068be44c6f5f18b4f5"
+    },
+    {
+      "file": "GRAMUSDT-aggTrades-2026-11-06.zip",
+      "url": "https://data.binance.vision/data/futures/um/daily/aggTrades/GRAMUSDT/GRAMUSDT-aggTrades-2026-11-06.zip",
+      "sha256": "43dc0e8353b588c8b10e370fdaeb4626ffae922b72b647e01deecfb350855b43",
+      "bytes": 300199,
+      "csv_sha256": "e49832161bc8907624e0e3a8fda8c686b15556df4505bca1cdb14a32a2fe3e5d"
+    },
+    {
+      "file": "GRAMUSDT-aggTrades-2026-11-07.zip",
+      "url": "https://data.binance.vision/data/futures/um/daily/aggTrades/GRAMUSDT/GRAMUSDT-aggTrades-2026-11-07.zip",
+      "sha256": "5baa76567b78b6549209c4c5467e0b70a0af5871a1c361f399d1055ca7f943c1",
+      "bytes": 272167,
+      "csv_sha256": "3c934248dcd18947e4a38ce5945038d9266f7c5d9a5f512b152b9807d78927ad"
+    },
+    {
+      "file": "GRAMUSDT-aggTrades-2026-11-08.zip",
+      "url": "https://data.binance.vision/data/futures/um/daily/aggTrades/GRAMUSDT/GRAMUSDT-aggTrades-2026-11-08.zip",
+      "sha256": "3095dc9afd15145e9ecd3573b9f4f178135243ab8390cbeaccd984a6d1007a5b",
+      "bytes": 315047,
+      "csv_sha256": "d3f46d25ee14e0b51d924610d21a1360c0c8827a8c20d065a7171e09d8be8344"
+    },
+    {
+      "file": "GRAMUSDT-aggTrades-2026-11-09.zip",
+      "url": "https://data.binance.vision/data/futures/um/daily/aggTrades/GRAMUSDT/GRAMUSDT-aggTrades-2026-11-09.zip",
+      "sha256": "0b21c4083c2c35112d2027f20c1f74589fe3d6d6609709142b195d66f7e1768b",
+      "bytes": 325539,
+      "csv_sha256": "2d3a4685adfee51939e751164614dbf4c794ccdda5663f1848a386cb9b1ef3f9"
+    },
+    {
+      "file": "GRAMUSDT-aggTrades-2026-11-10.zip",
+      "url": "https://data.binance.vision/data/futures/um/daily/aggTrades/GRAMUSDT/GRAMUSDT-aggTrades-2026-11-10.zip",
+      "sha256": "c7308685b815bda90145480ece3f50ac7c5a9d6332594cfb079d7403bb23feb8",
+      "bytes": 778219,
+      "csv_sha256": "4afe94e7bffb0aae2756260ae955f168bb56a1daca5e6c8fff44f8b894197fd7"
+    },
+    {
+      "file": "GRAMUSDT-aggTrades-2026-11-11.zip",
+      "url": "https://data.binance.vision/data/futures/um/daily/aggTrades/GRAMUSDT/GRAMUSDT-aggTrades-2026-11-11.zip",
+      "sha256": "e40a801336b0fe150a7a7073f5421d73f3f7aa5f5275ef4e7127bc28a984bfd6",
+      "bytes": 1187797,
+      "csv_sha256": "409c280b6f67db3e2d40d385961283d7a2fdde8859435b16e25e0ba43bb93e0b"
+    },
+    {
+      "file": "GRAMUSDT-aggTrades-2026-11-12.zip",
+      "url": "https://data.binance.vision/data/futures/um/daily/aggTrades/GRAMUSDT/GRAMUSDT-aggTrades-2026-11-12.zip",
+      "sha256": "510fae9c5aceb40cf429b33458e40962eeb20c7b9b4df18a9af3c7e09d8e17c5",
+      "bytes": 1336211,
+      "csv_sha256": "1ddd500d6b18c8852eabc886dca69d1aa079a7a07415ffa2af4b5212bfbeaebd"
+    },
+    {
+      "file": "GRAMUSDT-aggTrades-2026-11-13.zip",
+      "url": "https://data.binance.vision/data/futures/um/daily/aggTrades/GRAMUSDT/GRAMUSDT-aggTrades-2026-11-13.zip",
+      "sha256": "e0ee049acaf1fd49e8d46122deccb4c68e17e29d3b54c72470375e5caf818e2d",
+      "bytes": 670857,
+      "csv_sha256": "4d5a464801f0d2cf03b8a8a4382b90b5e3f9cb21deaef27068c345b70f317a25"
+    },
+    {
+      "file": "GRAMUSDT-aggTrades-2026-11-14.zip",
+      "url": "https://data.binance.vision/data/futures/um/daily/aggTrades/GRAMUSDT/GRAMUSDT-aggTrades-2026-11-14.zip",
+      "sha256": "9312f09d219ccbadd62e8dec0f84c0a5ff3a2b2a953cb1c6dd26f7c40bbab627",
+      "bytes": 643223,
+      "csv_sha256": "78ac4c41d711f8836cff225452af5eb2dcf1f52c4d977f34db0722657de1fe50"
+    },
+    {
+      "file": "GRAMUSDT-aggTrades-2026-11-15.zip",
+      "url": "https://data.binance.vision/data/futures/um/daily/aggTrades/GRAMUSDT/GRAMUSDT-aggTrades-2026-11-15.zip",
+      "sha256": "c10e56fe88e67946f679166c4f9b241f4f0efa5a7635559a46b1c6df3ac9d831",
+      "bytes": 361084,
+      "csv_sha256": "deefaa0b287f96e5a3c407e26f125ccc6f0e9c1a8b5b3c9722f24bba50afff99"
+    },
+    {
+      "file": "GRAMUSDT-aggTrades-2026-11-16.zip",
+      "url": "https://data.binance.vision/data/futures/um/daily/aggTrades/GRAMUSDT/GRAMUSDT-aggTrades-2026-11-16.zip",
+      "sha256": "5e030327874e0a296aded35d3da990e8f531024a7d4134e8972d14955223c7ee",
+      "bytes": 347200,
+      "csv_sha256": "d61da21f836dfcb73a9482f9f5b805039e1782afef3e1eb1067af51eb0333a24"
+    }
+  ],
+  "minuteKlines": [
+    {
+      "file": "BTCUSDT-1m-2026-11.zip",
+      "url": "https://data.binance.vision/data/futures/um/monthly/klines/BTCUSDT/1m/BTCUSDT-1m-2026-11.zip",
+      "sha256": "601a5e0db52ffa41f6738fce8e43c55bf9f2f7dc27b23f2ecc30f49a106c2aba"
+    },
+    {
+      "file": "GRAMUSDT-1m-2026-11.zip",
+      "url": "https://data.binance.vision/data/futures/um/monthly/klines/GRAMUSDT/1m/GRAMUSDT-1m-2026-11.zip",
+      "sha256": "383fd7506d4d6c45e5baa3bc7477a536a9e724a261c7336e7b63bc6590c506aa"
+    }
+  ]
+}

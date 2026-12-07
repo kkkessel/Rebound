@@ -1,0 +1,17 @@
+#chartZoom { display:flex; align-items:center; gap:5px; padding-top:4px; }
+#chartZoom button { min-height:44px; min-width:44px; border:0; border-radius:10px; color:var(--fg); background:var(--soft); font-size:20px; }
+#chartZoom #zoomLive { margin-left:auto; font-size:14px; font-weight:550; padding:0 12px; }
+#chartZoom button:disabled { opacity:.55; }
+#chartZoom[hidden], #forecastPrices[hidden], #forecastCheck[hidden] { display:none; }
+#forecastPrices { border-top:var(--hair); margin-top:10px; }
+#forecastPrices summary { min-height:44px; display:flex; align-items:center; justify-content:space-between; font-size:14px; font-weight:550; }
+#forecastPrices summary::after { content:'⌄'; color:var(--sub); }
+#forecastPrices[open] summary::after { transform:rotate(180deg); }
+#forecastTable table { width:100%; border-collapse:collapse; font-variant-numeric:tabular-nums; font-size:13px; }
+#forecastTable caption { text-align:left; font-weight:550; margin:4px 0; }
+#forecastTable td, #forecastTable th { text-align:right; padding:5px 2px; border-bottom:var(--hair); }
+#forecastTable th:first-child { text-align:left; }
+#forecastTable .rb-value { display:block; }
+#forecastTable .rb-hidden { position:absolute; overflow:hidden; clip:rect(0,0,0,0); width:1px; height:1px; }
+#forecastTable p { font-size:13px; color:var(--sub); }
+#candleInfo { max-width:calc(100% - 10px); overflow-wrap:anywhere; }

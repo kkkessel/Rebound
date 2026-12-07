@@ -1,0 +1,164 @@
+{
+  "libSystem.B": {
+    "exports": {
+      "__Unwind_Resume": "/usr/lib/system/libunwind.dylib",
+      "___stack_chk_fail": "/usr/lib/system/libsystem_c.dylib",
+      "___stack_chk_guard": "/usr/lib/system/libsystem_c.dylib",
+      "__Block_object_assign": "/usr/lib/system/libsystem_blocks.dylib",
+      "__Block_object_dispose": "/usr/lib/system/libsystem_blocks.dylib",
+      "__NSConcreteStackBlock": "/usr/lib/system/libsystem_blocks.dylib"
+    },
+    "sources": [
+      {
+        "url": "https://raw.githubusercontent.com/xybp888/iOS-SDKs/4a48e5409f8ea6ac422c44d91b86fa0f8ae010ff/iPhoneOS16.1.sdk/usr/lib/libSystem.B.tbd",
+        "sha256": "e669ce32132e2a6ffccca65640a5e26827150bcec3a7c34c7cb5a08dadd1cc80"
+      }
+    ]
+  },
+  "libobjc.A": {
+    "exports": {
+      "_OBJC_METACLASS_$_NSObject": "/usr/lib/libobjc.A.dylib",
+      "_objc_storeStrong": "/usr/lib/libobjc.A.dylib",
+      "__objc_empty_cache": "/usr/lib/libobjc.A.dylib",
+      "_objc_msgSendSuper2": "/usr/lib/libobjc.A.dylib",
+      "_objc_setProperty_atomic_copy": "/usr/lib/libobjc.A.dylib",
+      "_objc_retainAutoreleasedReturnValue": "/usr/lib/libobjc.A.dylib",
+      "_objc_autoreleasePoolPush": "/usr/lib/libobjc.A.dylib",
+      "_objc_setProperty_atomic": "/usr/lib/libobjc.A.dylib",
+      "_objc_getProperty": "/usr/lib/libobjc.A.dylib",
+      "_objc_release": "/usr/lib/libobjc.A.dylib",
+      "_objc_retain": "/usr/lib/libobjc.A.dylib",
+      "_objc_alloc": "/usr/lib/libobjc.A.dylib",
+      "_objc_autoreleasePoolPop": "/usr/lib/libobjc.A.dylib",
+      "___objc_personality_v0": "/usr/lib/libobjc.A.dylib",
+      "_objc_unsafeClaimAutoreleasedReturnValue": "/usr/lib/libobjc.A.dylib",
+      "_objc_enumerationMutation": "/usr/lib/libobjc.A.dylib",
+      "_objc_msgSend": "/usr/lib/libobjc.A.dylib",
+      "_objc_autoreleaseReturnValue": "/usr/lib/libobjc.A.dylib"
+    },
+    "sources": [
+      {
+        "url": "https://raw.githubusercontent.com/xybp888/iOS-SDKs/4a48e5409f8ea6ac422c44d91b86fa0f8ae010ff/iPhoneOS16.1.sdk/usr/lib/libobjc.A.tbd",
+        "sha256": "50f4d40156cf4cdcba61f17322c90f9f6b9df01f2235caea6e13dc3203d276eb"
+      }
+    ]
+  },
+  "CoreGraphics": {
+    "exports": {
+      "_CGRectZero": "/System/Library/Frameworks/CoreGraphics.framework/CoreGraphics"
+    },
+    "sources": [
+      {
+        "url": "https://raw.githubusercontent.com/xybp888/iOS-SDKs/4a48e5409f8ea6ac422c44d91b86fa0f8ae010ff/iPhoneOS16.1.sdk/System/Library/Frameworks/CoreGraphics.framework/CoreGraphics.tbd",
+        "sha256": "f00c660553bf9746f855741003502ba4cf4e4095416453d571446dffe5c29374"
+      }
+    ]
+  },
+  "CoreFoundation": {
+    "exports": {
+      "___NSDictionary0__": "/System/Library/Frameworks/CoreFoundation.framework/CoreFoundation",
+      "___NSArray0__": "/System/Library/Frameworks/CoreFoundation.framework/CoreFoundation",
+      "___CFConstantStringClassReference": "/System/Library/Frameworks/CoreFoundation.framework/CoreFoundation"
+    },
+    "sources": [
+      {
+        "url": "https://raw.githubusercontent.com/xybp888/iOS-SDKs/4a48e5409f8ea6ac422c44d91b86fa0f8ae010ff/iPhoneOS16.1.sdk/System/Library/Frameworks/CoreFoundation.framework/CoreFoundation.tbd",
+        "sha256": "94545fded8f6ac18a5e43abc10699250de091ee6893a669e03209a8f0be024b7"
+      }
+    ]
+  },
+  "Foundation": {
+    "exports": {
+      "_OBJC_CLASS_$_NSURLSession": "/System/Library/Frameworks/Foundation.framework/Foundation",
+      "_OBJC_CLASS_$_NSNumber": "/System/Library/Frameworks/Foundation.framework/Foundation",
+      "_OBJC_CLASS_$_NSString": "/System/Library/Frameworks/Foundation.framework/Foundation",
+      "_OBJC_CLASS_$_NSMutableString": "/System/Library/Frameworks/Foundation.framework/Foundation",
+      "_OBJC_CLASS_$_NSBundle": "/System/Library/Frameworks/Foundation.framework/Foundation",
+      "_OBJC_CLASS_$_NSCharacterSet": "/System/Library/Frameworks/Foundation.framework/Foundation",
+      "_OBJC_CLASS_$_NSURLRequest": "/System/Library/Frameworks/Foundation.framework/Foundation",
+      "_OBJC_CLASS_$_NSOperationQueue": "/System/Library/Frameworks/Foundation.framework/Foundation",
+      "_OBJC_CLASS_$_NSURLSessionConfiguration": "/System/Library/Frameworks/Foundation.framework/Foundation",
+      "_OBJC_CLASS_$_NSJSONSerialization": "/System/Library/Frameworks/Foundation.framework/Foundation",
+      "_OBJC_CLASS_$_NSMutableArray": "/System/Library/Frameworks/CoreFoundation.framework/CoreFoundation",
+      "_OBJC_CLASS_$_NSURL": "/System/Library/Frameworks/CoreFoundation.framework/CoreFoundation",
+      "_OBJC_CLASS_$_NSDate": "/System/Library/Frameworks/CoreFoundation.framework/CoreFoundation",
+      "_OBJC_CLASS_$_NSArray": "/System/Library/Frameworks/CoreFoundation.framework/CoreFoundation",
+      "_OBJC_CLASS_$_NSUserDefaults": "/System/Library/Frameworks/CoreFoundation.framework/CoreFoundation",
+      "_OBJC_CLASS_$_NSMutableDictionary": "/System/Library/Frameworks/CoreFoundation.framework/CoreFoundation",
+      "_OBJC_CLASS_$_NSDictionary": "/System/Library/Frameworks/CoreFoundation.framework/CoreFoundation"
+    },
+    "sources": [
+      {
+        "url": "https://raw.githubusercontent.com/xybp888/iOS-SDKs/4a48e5409f8ea6ac422c44d91b86fa0f8ae010ff/iPhoneOS16.1.sdk/System/Library/Frameworks/Foundation.framework/Foundation.tbd",
+        "sha256": "cffdce4ba4e35c352ae5dfa8ed998771f1e236f986a9deff4e3ad03486bd22ea"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/xybp888/iOS-SDKs/4a48e5409f8ea6ac422c44d91b86fa0f8ae010ff/iPhoneOS16.1.sdk/System/Library/Frameworks/CoreFoundation.framework/CoreFoundation.tbd",
+        "sha256": "94545fded8f6ac18a5e43abc10699250de091ee6893a669e03209a8f0be024b7"
+      }
+    ]
+  },
+  "UIKit": {
+    "exports": {
+      "_OBJC_CLASS_$_UIWindow": "/System/Library/PrivateFrameworks/UIKitCore.framework/UIKitCore",
+      "_OBJC_CLASS_$_UIColor": "/System/Library/PrivateFrameworks/UIKitCore.framework/UIKitCore",
+      "_OBJC_METACLASS_$_UIViewController": "/System/Library/PrivateFrameworks/UIKitCore.framework/UIKitCore",
+      "_OBJC_CLASS_$_UIScreen": "/System/Library/PrivateFrameworks/UIKitCore.framework/UIKitCore",
+      "_OBJC_CLASS_$_UIViewController": "/System/Library/PrivateFrameworks/UIKitCore.framework/UIKitCore",
+      "_OBJC_CLASS_$_UIResponder": "/System/Library/PrivateFrameworks/UIKitCore.framework/UIKitCore",
+      "_UIApplicationMain": "/System/Library/PrivateFrameworks/UIKitCore.framework/UIKitCore",
+      "_OBJC_CLASS_$_UIApplication": "/System/Library/PrivateFrameworks/UIKitCore.framework/UIKitCore",
+      "_OBJC_METACLASS_$_UIResponder": "/System/Library/PrivateFrameworks/UIKitCore.framework/UIKitCore"
+    },
+    "sources": [
+      {
+        "url": "https://raw.githubusercontent.com/xybp888/iOS-SDKs/4a48e5409f8ea6ac422c44d91b86fa0f8ae010ff/iPhoneOS16.1.sdk/System/Library/Frameworks/UIKit.framework/UIKit.tbd",
+        "sha256": "dff4de2bac882133e8ac42acdc81a9c9783bca9c6f963bfa97ccd200a74d699d"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/xybp888/iOS-SDKs/4a48e5409f8ea6ac422c44d91b86fa0f8ae010ff/iPhoneOS16.1.sdk/System/Library/PrivateFrameworks/UIKitCore.framework/UIKitCore.tbd",
+        "sha256": "0d893bdaaad40fa8e4a396420db33260a4bb82c4b83f9c2db590839108e8e62e"
+      }
+    ]
+  },
+  "WebKit": {
+    "exports": {
+      "_OBJC_CLASS_$_WKWebViewConfiguration": "/System/Library/Frameworks/WebKit.framework/WebKit",
+      "_OBJC_CLASS_$_WKWebsiteDataStore": "/System/Library/Frameworks/WebKit.framework/WebKit",
+      "_OBJC_CLASS_$_WKWebView": "/System/Library/Frameworks/WebKit.framework/WebKit"
+    },
+    "sources": [
+      {
+        "url": "https://raw.githubusercontent.com/xybp888/iOS-SDKs/4a48e5409f8ea6ac422c44d91b86fa0f8ae010ff/iPhoneOS16.1.sdk/System/Library/Frameworks/WebKit.framework/WebKit.tbd",
+        "sha256": "fae26ca0e74ae2d3d37739ffae727391bd4704a5153a4b3140f23eee96af4a94"
+      }
+    ]
+  },
+  "AudioToolbox": {
+    "exports": {
+      "_AudioServicesCreateSystemSoundID": "/System/Library/Frameworks/AudioToolbox.framework/AudioToolbox",
+      "_AudioServicesPlaySystemSound": "/System/Library/Frameworks/AudioToolbox.framework/AudioToolbox"
+    },
+    "sources": [
+      {
+        "url": "https://raw.githubusercontent.com/xybp888/iOS-SDKs/4a48e5409f8ea6ac422c44d91b86fa0f8ae010ff/iPhoneOS16.1.sdk/System/Library/Frameworks/AudioToolbox.framework/AudioToolbox.tbd",
+        "sha256": "45a560d047549f413a604bdde210ce5d09c26cc60f33f978c1716cae911cf828"
+      }
+    ]
+  },
+  "Security": {
+    "exports": {
+      "_kSecAttrService": "/System/Library/Frameworks/Security.framework/Security",
+      "_kSecClassGenericPassword": "/System/Library/Frameworks/Security.framework/Security",
+      "_kSecAttrAccount": "/System/Library/Frameworks/Security.framework/Security",
+      "_SecItemDelete": "/System/Library/Frameworks/Security.framework/Security",
+      "_kSecClass": "/System/Library/Frameworks/Security.framework/Security"
+    },
+    "sources": [
+      {
+        "url": "https://raw.githubusercontent.com/xybp888/iOS-SDKs/4a48e5409f8ea6ac422c44d91b86fa0f8ae010ff/iPhoneOS16.1.sdk/System/Library/Frameworks/Security.framework/Security.tbd",
+        "sha256": "977f4c0439e9993dddae4ac4b66ff4b3f7fc17f7474a33dbf0823357065ba753"
+      }
+    ]
+  }
+}

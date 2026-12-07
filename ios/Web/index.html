@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="ru"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' file:; style-src 'self' file:; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<title>Rebound</title><link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="recent21.css"><link rel="stylesheet" href="chart21.css">
+<script defer src="model.js"></script><script defer src="forecast.js"></script><script defer src="forecast-data.js"></script><script defer src="market-data.js"></script><script defer src="forecast21.js"></script>
+<script defer src="chart-gestures21.js"></script>
+<script defer src="recent21.js"></script>
+<script defer src="bounce21.js"></script>
+<script defer src="stream21.js"></script>
+<script defer src="analysis21.js"></script>
+<script defer src="updates.js"></script>
+<script defer src="app.js"></script></head>
+<body><main>
+<section id="home">
+<header class="screenHeader"><h1>Rebound</h1><span id="status" role="status">Подключение…</span></header>
+<section class="marketCard" aria-label="График контракта">
+  <div class="marketHead">
+    <label class="picker"><select id="symbol" aria-label="Выбрать контракт"></select></label>
+    <span id="venueName">Binance Futures</span>
+  </div>
+  <div class="quoteRow"><div class="quote"><strong id="price">—</strong><span id="unit">USDT</span></div><time id="clock" aria-label="Время котировки">—</time></div>
+  <div id="periods" role="group" aria-label="Интервал свечей"></div>
+  <div class="plot"><canvas id="chart" tabindex="0" role="img" aria-label="Свечной график фьючерса"></canvas><span id="plotMessage"></span><span id="candleGuide" hidden></span><output id="candleInfo" hidden></output></div>
+  <div id="chartZoom" class="rb-zoom" role="group" aria-label="Масштаб графика"><button id="zoomOut" type="button" aria-label="Отдалить">−</button><button id="zoomIn" type="button" aria-label="Приблизить">+</button><button id="zoomLive" type="button">К текущим</button></div>
+</section>
+<section class="signal"><div class="analysisTabs" role="group" aria-label="Анализ рынка"><button id="actionTab" aria-controls="actionPanel" aria-pressed="true">Следующее действие</button><button id="forecastTab" aria-controls="forecastPanel" aria-pressed="false">Прогноз</button></div><div id="actionPanel" aria-live="polite"><span class="caption">Проверка каждые 10 с</span>
+<h2 id="direction">Ждать</h2><p id="reason"></p><p id="watch" hidden></p><div id="levels"></div></div><div id="forecastPanel" hidden><span class="caption" id="forecastHorizon"></span><h2 id="forecastTitle"></h2><p id="forecastValue"></p><p id="forecastRange"></p><p id="forecastBand"></p><small id="forecastNote"></small><details id="forecastPrices"><summary>Цены трёх свечей</summary><div id="forecastTable"></div></details><details id="forecastCheck"><summary>Проверка на истории</summary><p id="forecastStats"></p></details></div></section>
+<h2 class="sectionTitle">Последние сигналы</h2><div id="journal"></div>
+<details class="about" id="help"><summary><span class="infoIcon" aria-hidden="true">!</span>Справочная информация</summary>
+<h3 id="moveTitle">Движение цены</h3><p id="movement">Загрузка котировок…</p>
+<h3 id="newsTitle">Новости</h3><div id="news"></div>
+<details class="evidence"><summary>Проверка на истории</summary><p>На сделках BTC и GRAM за 10–16 ноября 2026 года основной внутрисвечной детектор отметил 178 из 1 799 размеченных разворотов. Совпали 178 из 284 отметок (62,7%). Для минутного подтверждения на тех же поворотах совпали 217 из 896 отметок (24,2%).</p><p>Минутное наблюдение оценивается отдельно. На закрытых минутных барах по минутной разметке совпали 446 из 1 433 подтверждений, найдено 446 из 1 327 разворотов. Такая отметка не добавляет сделку в журнал.</p></details>
+<h3>Как определяется сигнал</h3><p>Каждые 10 секунд Rebound ищет возврат цены от свежего минимума или максимума. У поддержки или сопротивления достаточно меньшего возврата, если цена вернулась на сторону поддержки или сопротивления, с которой началось движение. После касания не менее 60% объёма должны дать сделки в сторону отскока. Отметка указывает, где возник отскок.</p><p>Для записи LONG цена должна вернуться от нижней границы последних 20 закрытых пятиминутных свечей, а покупки должны составить не менее 52% объёма текущей свечи. Для SHORT условия зеркальные. Также учитываются тень свечи и волатильность. Если движение и объём с предыдущей проверки подтверждают направление, их доля появляется в пояснении. Повтор у близкого уровня возможен через 90 секунд. Стоп и цель отслеживаются по поступающим ценам в течение пяти минут.</p>
+
+</details><p id="notice" role="status"></p></section>
+<section id="wallet" hidden aria-label="Walt"><header><h1>Walt</h1></header>
+<div id="waltPersonal" class="walletCard">
+<h2>Личный счёт</h2>
+<p>В Telegram баланс виден на главном экране Walt, а открытые позиции — в разделе фьючерсов.</p>
+<a id="openTelegram" href="https://t.me/walt">Открыть Walt в Telegram ↗</a>
+</div>
+<details class="about" id="waltAccess"><summary>Почему баланс виден только в Walt?</summary>
+<p>MCP Walt предоставляет данные отдельного агентского счёта. Чтобы показывать баланс и позиции вашего личного счёта в Rebound, нужен отдельный доступ от Walt.</p></details>
+<p id="walletStatus" role="status"></p></section>
+<section id="settings" hidden aria-label="Настройки">
+  <header class="screenHeader"><h1>Настройки</h1></header>
+  <section class="settingsGroup" aria-labelledby="marketGroup">
+    <h2 class="sectionTitle" id="marketGroup">Графики</h2>
+    <div id="marketsSettings" class="settingsCard"></div>
+  </section>
+  <section class="settingsGroup" aria-labelledby="appearanceGroup">
+    <h2 class="sectionTitle" id="appearanceGroup">Оформление</h2>
+    <div class="settingsCard"><label class="setting themeSetting">Тема<select id="theme"><option value="auto">Как в iOS</option><option value="light">Светлая</option><option value="dark">Тёмная</option></select></label></div>
+  </section>
+  <section class="settingsGroup" aria-labelledby="soundGroup">
+    <h2 class="sectionTitle" id="soundGroup">Звук</h2>
+    <div class="settingsCard">
+      <label class="setting">Звуки приложения<input id="sounds" type="checkbox" role="switch" checked></label>
+      <div class="tests">
+        <button id="testChange" type="button" aria-label="Прослушать звук смены действия"><span class="playIcon" aria-hidden="true"></span>Смена действия</button>
+        <button id="testConfirm" type="button" aria-label="Прослушать звук нового сигнала"><span class="playIcon" aria-hidden="true"></span>Новый сигнал</button>
+      </div>
+    </div>
+    <p class="soundHint">Прослушать образцы можно и с выключенными звуками.</p>
+  </section>
+  <section class="settingsGroup" aria-labelledby="updatesGroup">
+    <h2 class="sectionTitle" id="updatesGroup">Обновления</h2>
+    <div class="settingsCard updatesCard">
+      <div class="setting"><span>Версия приложения</span><span id="installedVersion">3.0.0</span></div>
+      <button id="checkUpdate" type="button">Проверить обновления</button>
+      <p id="updateStatus" role="status" hidden></p>
+      <div id="updateDetails" hidden>
+        <h3>Что изменилось</h3>
+        <p id="updateNotes"></p>
+        <button id="downloadUpdate" type="button" hidden>Скачать IPA</button>
+        <p id="updateHelp" hidden>Файл откроется для загрузки в браузере. Сохраните его в «Файлы» для установки вручную.</p>
+      </div>
+    </div>
+  </section>
+</section>
+</main>
+<nav class="bottomTabs" aria-label="Вкладки">
+  <button data-screen="home" aria-current="page"><span class="tabIcon homeIcon" aria-hidden="true"></span>Главная</button>
+  <button data-screen="wallet"><span class="tabIcon walletIcon" aria-hidden="true"></span>Walt</button>
+  <button data-screen="settings"><span class="tabIcon settingsIcon" aria-hidden="true"></span>Настройки</button>
+</nav>
+</body></html>

@@ -1,0 +1,565 @@
+{
+  "sample": "holdout3328",
+  "stepConvention": "Input ends on the last closed bar before origin. Three complete targets start at origin.",
+  "mape": "Absolute error divided by the corresponding realized price. Equal weights across fields and steps. Pooled origins have equal weight.",
+  "bandScope": "For a paired 2.0 vs 2.1 central close-band score the last input bar must be at or beyond the shipped 2.0 profile.testStart; widths relative to last known close. No O/H/L in 2.0; its bands describe future closes.",
+  "horizonBars": 3,
+  "inputBars": 160,
+  "source": "Binance USD-M public klines, native instrument and interval",
+  "sources": {
+    "forecast_2_0.js": "7b9732bed97e8d74a5c17d18e11e8070089dd0db34909f1aa00e4961c23e85da",
+    "forecast_2_0_profile.js": "988dc54b093407ec2de6cb97580016de95e678a96d0562ddd806ab6f3e9d5bba",
+    "kronos_mini_2_0.json": "fd98963fb8f12e69ec174306b6afe7e47dbf6f2c04f1e50849d19250ab089c31",
+    "forecast21.js": "622aadb8294ee005433a63837430e330bd3fc498aa67846ed09bc320c277542d"
+  },
+  "cells": [
+    {
+      "symbol": "BTCUSDT",
+      "period": "5m",
+      "sourceSHA256": "6a36377438633f2d3b1f1f16da3072116609a4d29ce876927d0a1f78e98e7477",
+      "declaredLegacyTestStartUTC": "2026-11-29T16:45:00.000Z",
+      "scheduled": 1536,
+      "models": {
+        "rebound20": {
+          "n": 1536,
+          "firstOriginUTC": "2026-11-16T00:00:00.000Z",
+          "lastOriginUTC": "2026-12-01T23:45:00.000Z",
+          "closeMapePctByLead": [
+            0.13454197114804994,
+            0.18380544292912349,
+            0.21188811913200203
+          ],
+          "meanCloseMapePct": 0.17674517773639184,
+          "ohlcMapePct": null,
+          "matchedCloseBands": {
+            "origins": 220,
+            "hitsByLead": [
+              166,
+              172,
+              176
+            ],
+            "coveragePctByLead": [
+              75.45454545454545,
+              78.18181818181819,
+              80
+            ],
+            "meanWidthPctOfOriginByLead": [
+              0.37834468223735174,
+              0.5188442683857653,
+              0.653366058295079
+            ]
+          }
+        },
+        "rebound21": {
+          "n": 1536,
+          "firstOriginUTC": "2026-11-16T00:00:00.000Z",
+          "lastOriginUTC": "2026-12-01T23:45:00.000Z",
+          "closeMapePctByLead": [
+            0.13455262020643602,
+            0.18366238793113365,
+            0.21199817102053578
+          ],
+          "meanCloseMapePct": 0.17673772638603513,
+          "ohlcMapePct": 0.14717389970224468,
+          "fieldMapePct": {
+            "o": 0.10610089415997932,
+            "h": 0.15216153814758568,
+            "l": 0.1536954401153786,
+            "c": 0.1767377263860351
+          },
+          "matchedCloseBands": {
+            "origins": 220,
+            "hitsByLead": [
+              170,
+              168,
+              173
+            ],
+            "coveragePctByLead": [
+              77.27272727272727,
+              76.36363636363636,
+              78.63636363636364
+            ],
+            "meanWidthPctOfOriginByLead": [
+              0.37828608271901,
+              0.5376754189597933,
+              0.6632075766375868
+            ]
+          }
+        },
+        "lastClose": {
+          "n": 1536,
+          "firstOriginUTC": "2026-11-16T00:00:00.000Z",
+          "lastOriginUTC": "2026-12-01T23:45:00.000Z",
+          "closeMapePctByLead": [
+            0.13455262020643602,
+            0.18366238793113365,
+            0.21199817102053578
+          ],
+          "meanCloseMapePct": 0.17673772638603513,
+          "ohlcMapePct": 0.15962341379489875,
+          "fieldMapePct": {
+            "o": 0.10610089415997932,
+            "h": 0.17448888639936952,
+            "l": 0.181166148234211,
+            "c": 0.1767377263860351
+          },
+          "matchedCloseBands": {
+            "origins": 0,
+            "hitsByLead": [
+              0,
+              0,
+              0
+            ],
+            "coveragePctByLead": [
+              null,
+              null,
+              null
+            ],
+            "meanWidthPctOfOriginByLead": [
+              null,
+              null,
+              null
+            ]
+          }
+        }
+      }
+    },
+    {
+      "symbol": "BTCUSDT",
+      "period": "1h",
+      "sourceSHA256": "31ca028b2876ed63ecf99e7f2fd060b3de35e841d3612765dab535ba57df9af3",
+      "declaredLegacyTestStartUTC": "2026-11-15T09:00:00.000Z",
+      "scheduled": 128,
+      "models": {
+        "rebound20": {
+          "n": 128,
+          "firstOriginUTC": "2026-11-16T00:00:00.000Z",
+          "lastOriginUTC": "2026-12-01T21:00:00.000Z",
+          "closeMapePctByLead": [
+            0.42505433048094904,
+            0.6566590224285538,
+            0.7743276582909389
+          ],
+          "meanCloseMapePct": 0.6186803370668139,
+          "ohlcMapePct": null,
+          "matchedCloseBands": {
+            "origins": 128,
+            "hitsByLead": [
+              106,
+              109,
+              108
+            ],
+            "coveragePctByLead": [
+              82.8125,
+              85.15625,
+              84.375
+            ],
+            "meanWidthPctOfOriginByLead": [
+              1.3706422060293693,
+              2.1352585178137873,
+              2.7651680553560842
+            ]
+          }
+        },
+        "rebound21": {
+          "n": 128,
+          "firstOriginUTC": "2026-11-16T00:00:00.000Z",
+          "lastOriginUTC": "2026-12-01T21:00:00.000Z",
+          "closeMapePctByLead": [
+            0.42426026577626813,
+            0.6638041181036124,
+            0.7762348688896865
+          ],
+          "meanCloseMapePct": 0.6214330842565223,
+          "ohlcMapePct": 0.5251862248699969,
+          "fieldMapePct": {
+            "o": 0.362733502583169,
+            "h": 0.5310099991225459,
+            "l": 0.5855683135177508,
+            "c": 0.6214330842565218
+          },
+          "matchedCloseBands": {
+            "origins": 128,
+            "hitsByLead": [
+              103,
+              102,
+              103
+            ],
+            "coveragePctByLead": [
+              80.46875,
+              79.6875,
+              80.46875
+            ],
+            "meanWidthPctOfOriginByLead": [
+              1.254097576786168,
+              1.8721838424717,
+              2.5526134236767577
+            ]
+          }
+        },
+        "lastClose": {
+          "n": 128,
+          "firstOriginUTC": "2026-11-16T00:00:00.000Z",
+          "lastOriginUTC": "2026-12-01T21:00:00.000Z",
+          "closeMapePctByLead": [
+            0.42426026577626813,
+            0.6638041181036124,
+            0.7762348688896865
+          ],
+          "meanCloseMapePct": 0.6214330842565223,
+          "ohlcMapePct": 0.5740823528463627,
+          "fieldMapePct": {
+            "o": 0.362733502583169,
+            "h": 0.6004360893410253,
+            "l": 0.7117267352047346,
+            "c": 0.6214330842565218
+          },
+          "matchedCloseBands": {
+            "origins": 0,
+            "hitsByLead": [
+              0,
+              0,
+              0
+            ],
+            "coveragePctByLead": [
+              null,
+              null,
+              null
+            ],
+            "meanWidthPctOfOriginByLead": [
+              null,
+              null,
+              null
+            ]
+          }
+        }
+      }
+    },
+    {
+      "symbol": "GRAMUSDT",
+      "period": "5m",
+      "sourceSHA256": "3241fa3fdcf33d99ad219b770ac87fb3072019757d04b121793a2991d213c0ae",
+      "declaredLegacyTestStartUTC": "2026-11-29T16:45:00.000Z",
+      "scheduled": 1536,
+      "models": {
+        "rebound20": {
+          "n": 1536,
+          "firstOriginUTC": "2026-11-16T00:00:00.000Z",
+          "lastOriginUTC": "2026-12-01T23:45:00.000Z",
+          "closeMapePctByLead": [
+            0.18692562948047453,
+            0.25083759325786525,
+            0.2908296910534667
+          ],
+          "meanCloseMapePct": 0.24286430459726885,
+          "ohlcMapePct": null,
+          "matchedCloseBands": {
+            "origins": 220,
+            "hitsByLead": [
+              166,
+              164,
+              167
+            ],
+            "coveragePctByLead": [
+              75.45454545454545,
+              74.54545454545455,
+              75.9090909090909
+            ],
+            "meanWidthPctOfOriginByLead": [
+              0.48408105900369996,
+              0.6697077623762578,
+              0.8275144251318256
+            ]
+          }
+        },
+        "rebound21": {
+          "n": 1536,
+          "firstOriginUTC": "2026-11-16T00:00:00.000Z",
+          "lastOriginUTC": "2026-12-01T23:45:00.000Z",
+          "closeMapePctByLead": [
+            0.1859044091474367,
+            0.24857073781476638,
+            0.28918553280717313
+          ],
+          "meanCloseMapePct": 0.24122022658979209,
+          "ohlcMapePct": 0.2031554638337295,
+          "fieldMapePct": {
+            "o": 0.1596992764230154,
+            "h": 0.2045981832122645,
+            "l": 0.2071041691098482,
+            "c": 0.24122022658978992
+          },
+          "matchedCloseBands": {
+            "origins": 220,
+            "hitsByLead": [
+              169,
+              167,
+              173
+            ],
+            "coveragePctByLead": [
+              76.81818181818181,
+              75.9090909090909,
+              78.63636363636364
+            ],
+            "meanWidthPctOfOriginByLead": [
+              0.49823028869679487,
+              0.7142257378990894,
+              0.8484297010395633
+            ]
+          }
+        },
+        "lastClose": {
+          "n": 1536,
+          "firstOriginUTC": "2026-11-16T00:00:00.000Z",
+          "lastOriginUTC": "2026-12-01T23:45:00.000Z",
+          "closeMapePctByLead": [
+            0.1859044091474367,
+            0.24857073781476638,
+            0.28918553280717313
+          ],
+          "meanCloseMapePct": 0.24122022658979209,
+          "ohlcMapePct": 0.22591391104678676,
+          "fieldMapePct": {
+            "o": 0.1596992764230154,
+            "h": 0.24527961133985535,
+            "l": 0.25745652983448636,
+            "c": 0.24122022658978992
+          },
+          "matchedCloseBands": {
+            "origins": 0,
+            "hitsByLead": [
+              0,
+              0,
+              0
+            ],
+            "coveragePctByLead": [
+              null,
+              null,
+              null
+            ],
+            "meanWidthPctOfOriginByLead": [
+              null,
+              null,
+              null
+            ]
+          }
+        }
+      }
+    },
+    {
+      "symbol": "GRAMUSDT",
+      "period": "1h",
+      "sourceSHA256": "d0231370c82366b18df08cb4371b2fd67f927398c0f6dd93baee133e30fa8133",
+      "declaredLegacyTestStartUTC": "2026-11-15T09:00:00.000Z",
+      "scheduled": 128,
+      "models": {
+        "rebound20": {
+          "n": 128,
+          "firstOriginUTC": "2026-11-16T00:00:00.000Z",
+          "lastOriginUTC": "2026-12-01T21:00:00.000Z",
+          "closeMapePctByLead": [
+            0.5958515087552491,
+            0.8208785837373583,
+            0.9811627569234171
+          ],
+          "meanCloseMapePct": 0.7992976164720081,
+          "ohlcMapePct": null,
+          "matchedCloseBands": {
+            "origins": 128,
+            "hitsByLead": [
+              103,
+              102,
+              108
+            ],
+            "coveragePctByLead": [
+              80.46875,
+              79.6875,
+              84.375
+            ],
+            "meanWidthPctOfOriginByLead": [
+              1.6790098627592787,
+              2.526581123992166,
+              3.2561422688795427
+            ]
+          }
+        },
+        "rebound21": {
+          "n": 128,
+          "firstOriginUTC": "2026-11-16T00:00:00.000Z",
+          "lastOriginUTC": "2026-12-01T21:00:00.000Z",
+          "closeMapePctByLead": [
+            0.5966117537213217,
+            0.8221673170391449,
+            0.9748594139847905
+          ],
+          "meanCloseMapePct": 0.7978794949150857,
+          "ohlcMapePct": 0.6601413722991053,
+          "fieldMapePct": {
+            "o": 0.48144635383374385,
+            "h": 0.67484080618607,
+            "l": 0.6863988342615213,
+            "c": 0.7978794949150859
+          },
+          "matchedCloseBands": {
+            "origins": 128,
+            "hitsByLead": [
+              104,
+              101,
+              105
+            ],
+            "coveragePctByLead": [
+              81.25,
+              78.90625,
+              82.03125
+            ],
+            "meanWidthPctOfOriginByLead": [
+              1.8266239064004226,
+              2.655191116526008,
+              3.2582039228158997
+            ]
+          }
+        },
+        "lastClose": {
+          "n": 128,
+          "firstOriginUTC": "2026-11-16T00:00:00.000Z",
+          "lastOriginUTC": "2026-12-01T21:00:00.000Z",
+          "closeMapePctByLead": [
+            0.5966117537213217,
+            0.8221673170391449,
+            0.9748594139847905
+          ],
+          "meanCloseMapePct": 0.7978794949150857,
+          "ohlcMapePct": 0.7389022773069184,
+          "fieldMapePct": {
+            "o": 0.48144635383374385,
+            "h": 0.7541812767217116,
+            "l": 0.9221019837571323,
+            "c": 0.7978794949150859
+          },
+          "matchedCloseBands": {
+            "origins": 0,
+            "hitsByLead": [
+              0,
+              0,
+              0
+            ],
+            "coveragePctByLead": [
+              null,
+              null,
+              null
+            ],
+            "meanWidthPctOfOriginByLead": [
+              null,
+              null,
+              null
+            ]
+          }
+        }
+      }
+    }
+  ],
+  "models": {
+    "rebound20": {
+      "n": 3328,
+      "firstOriginUTC": "2026-11-16T00:00:00.000Z",
+      "lastOriginUTC": "2026-12-01T23:45:00.000Z",
+      "closeMapePctByLead": [
+        0.18763527102994176,
+        0.2574328477080677,
+        0.29954246682461494
+      ],
+      "meanCloseMapePct": 0.2482035285208748,
+      "ohlcMapePct": null,
+      "matchedCloseBands": {
+        "origins": 696,
+        "hitsByLead": [
+          541,
+          547,
+          559
+        ],
+        "coveragePctByLead": [
+          77.72988505747126,
+          78.5919540229885,
+          80.316091954023
+        ],
+        "meanWidthPctOfOriginByLead": [
+          0.8334613906292793,
+          1.2330415530442633,
+          1.575461821632297
+        ]
+      }
+    },
+    "rebound21": {
+      "n": 3328,
+      "firstOriginUTC": "2026-11-16T00:00:00.000Z",
+      "lastOriginUTC": "2026-12-01T23:45:00.000Z",
+      "closeMapePctByLead": [
+        0.18716755275938704,
+        0.256644959388213,
+        0.2986653357233451
+      ],
+      "meanCloseMapePct": 0.24749261595698172,
+      "ohlcMapePct": 0.2072799984461833,
+      "fieldMapePct": {
+        "o": 0.15514545782356978,
+        "h": 0.21103721006257004,
+        "l": 0.21544470994161427,
+        "c": 0.24749261595697924
+      },
+      "matchedCloseBands": {
+        "origins": 696,
+        "hitsByLead": [
+          546,
+          538,
+          554
+        ],
+        "coveragePctByLead": [
+          78.44827586206897,
+          77.29885057471265,
+          79.59770114942529
+        ],
+        "meanWidthPctOfOriginByLead": [
+          0.843629240746208,
+          1.2283365650296836,
+          1.5464724445977482
+        ]
+      }
+    },
+    "lastClose": {
+      "n": 3328,
+      "firstOriginUTC": "2026-11-16T00:00:00.000Z",
+      "lastOriginUTC": "2026-12-01T23:45:00.000Z",
+      "closeMapePctByLead": [
+        0.18716755275938704,
+        0.256644959388213,
+        0.2986653357233451
+      ],
+      "meanCloseMapePct": 0.24749261595698172,
+      "ohlcMapePct": 0.22843971262513307,
+      "fieldMapePct": {
+        "o": 0.15514545782356978,
+        "h": 0.245839974574361,
+        "l": 0.2652808021456223,
+        "c": 0.24749261595697924
+      },
+      "matchedCloseBands": {
+        "origins": 0,
+        "hitsByLead": [
+          0,
+          0,
+          0
+        ],
+        "coveragePctByLead": [
+          null,
+          null,
+          null
+        ],
+        "meanWidthPctOfOriginByLead": [
+          null,
+          null,
+          null
+        ]
+      }
+    }
+  }
+}
